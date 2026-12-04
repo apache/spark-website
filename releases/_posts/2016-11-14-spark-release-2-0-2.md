@@ -15,6 +15,6 @@ Apache Spark 2.0.2 is a maintenance release containing stability fixes. We stron
 
 This release is based on the branch-2.0 maintenance branch of Spark and contains several bug fixes on top of 2.0.1. In addition, for the experimental Structured Streaming support, we have added support for Kafka 0.10 and runtime metrics.
 
-You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12315420&version=12338301).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.0.2).
 
 We would like to acknowledge all community members for contributing patches to this release.

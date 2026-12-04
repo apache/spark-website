@@ -25,6 +25,6 @@ Spark 2.4.4 is a maintenance release containing stability fixes. This release is
   - [[SPARK-28699]](https://issues.apache.org/jira/browse/SPARK-28699): Cache an indeterminate RDD could lead to incorrect result while stage rerun
   - [[SPARK-28780]](https://issues.apache.org/jira/browse/SPARK-28780): Spark 2.2 accidentally introduced the method LinearSVCModel.setWeightCol. This method works incorrectly, too. It is deprecated in 2.4.4 and will be removed in 3.0.0.
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-2.4.4).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.4.4).
 
 We would like to acknowledge all community members for contributing patches to this release.

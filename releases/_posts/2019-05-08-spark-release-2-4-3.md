@@ -19,6 +19,6 @@ Spark is still cross-published for 2.11 and 2.12 in Maven Central, and can be bu
 ### Notable changes
   - [[SPARK-27494]](https://issues.apache.org/jira/browse/SPARK-27494): It fixes a correctness bug in Kafka source v2, when processing NULL in the key value.
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-2.4.3).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.4.3).
 
 We would like to acknowledge all community members for contributing patches to this release.

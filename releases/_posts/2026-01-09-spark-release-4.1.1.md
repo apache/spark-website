@@ -13,6 +13,6 @@ meta:
 
 Apache Spark 4.1.1 is a maintenance release containing security and correctness fixes. This release is based on the branch-4.1 maintenance branch of Spark. We strongly recommend all 4.1 users to upgrade to this stable release.
 
-You can find the list of resolved issues and detailed changes in the [JIRA release notes](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12315420&version=12356469).
+You can find the list of resolved issues and detailed changes in the [JIRA release notes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%204.1.1).
 
 We would like to acknowledge all community members for contributing patches to this release.
