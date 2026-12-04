@@ -45,7 +45,7 @@ While being a maintenance release we did still upgrade some dependencies in this
 - [[SPARK-52635]](https://issues.apache.org/jira/browse/SPARK-52635): Upgrade ORC to 1.9.7
 - [[SPARK-53532]](https://issues.apache.org/jira/browse/SPARK-53532): Upgrade Jetty to 9.4.58.v20250814
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.5.7).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.5.7).
 
 We would like to acknowledge all community members for contributing patches to this release.
 

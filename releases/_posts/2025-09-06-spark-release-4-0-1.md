@@ -110,6 +110,6 @@ Apache Spark 4.0.1 is a maintenance release containing important correctness and
 - [[SPARK-53394]](https://issues.apache.org/jira/browse/SPARK-53394) UninterruptibleLock.isInterruptible should avoid duplicated interrupt
 - [[SPARK-53435]](https://issues.apache.org/jira/browse/SPARK-53435) Fix race condition in CachedRDDBuilder
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-4.0.1).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%204.0.1).
 
 We would like to acknowledge all community members for contributing patches to this release.

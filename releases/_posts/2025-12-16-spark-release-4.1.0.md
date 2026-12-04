@@ -25,7 +25,7 @@ Spark ML on Connect is GA for the Python client, with smarter model caching and 
 
 SQL Scripting is GA and enabled by default, with improved error handling and cleaner declarations. VARIANT is GA with shredding for faster reads on semi-structured data, plus recursive CTE support and new approximate data sketches (KLL and Theta).
 
-To download Apache Spark 4.1.0, please visit the [downloads](https://spark.apache.org/downloads.html) page. For [detailed changes](https://issues.apache.org/jira/projects/SPARK/versions/12355581), you can consult JIRA. We have also curated a list of high-level changes here, grouped by major components.
+To download Apache Spark 4.1.0, please visit the [downloads](https://spark.apache.org/downloads.html) page. For [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%204.1.0), you can consult JIRA. We have also curated a list of high-level changes here, grouped by major components.
 
 * This will become a table of contents (this text will be scraped).
 {:toc}

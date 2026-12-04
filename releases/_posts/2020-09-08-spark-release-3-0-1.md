@@ -47,6 +47,6 @@ Spark 3.0.1 is a maintenance release containing stability fixes. This release is
   - [[SPARK-32788]](https://issues.apache.org/jira/browse/SPARK-32788): non-partitioned table scan should not have partition filter. This will be fixed in Spark 3.0.2.
   - [[SPARK-32810]](https://issues.apache.org/jira/browse/SPARK-32810): CSV/JSON data sources should avoid globbing paths when inferring schema. This will be fixed in Spark 3.0.2.
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.0.1).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.0.1).
 
 We would like to acknowledge all community members for contributing patches to this release.

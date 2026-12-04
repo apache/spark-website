@@ -151,6 +151,6 @@ Spark 3.5.2 is the second maintenance release containing security and correctnes
 - [[SPARK-48494]](https://issues.apache.org/jira/browse/SPARK-48494): Update airlift:aircompressor to 0.27
 - [[SPARK-48920]](https://issues.apache.org/jira/browse/SPARK-48920): Upgrade ORC to 1.9.4
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.5.2).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.5.2).
 
 We would like to acknowledge all community members for contributing patches to this release.

@@ -40,6 +40,6 @@ While being a maintence release we did still upgrade some dependencies in this r
   - [[SPARK-37534]](https://issues.apache.org/jira/browse/SPARK-37534): Bump dev.ludovic.netlib to 2.2.1
   - [[SPARK-37656]](https://issues.apache.org/jira/browse/SPARK-37656): Upgrade SBT to 1.5.7
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.2.1).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.2.1).
 
 We would like to acknowledge all community members for contributing patches to this release.

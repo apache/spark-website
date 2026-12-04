@@ -21,6 +21,6 @@ Spark is still cross-published for 2.11 and 2.12 in Maven Central, and can be bu
   - [[SPARK-27419]](https://issues.apache.org/jira/browse/SPARK-27419): When setting `spark.executor.heartbeatInterval` to a value less than 1 seconds, it will always fail because the value will be converted to 0 and the heartbeat will always timeout and finally kill the executor.
   - Revert [[SPARK-25250]](https://issues.apache.org/jira/browse/SPARK-25250): It may cause the job to hang forever, and is reverted in 2.4.2.
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-2.4.2).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.4.2).
 
 We would like to acknowledge all community members for contributing patches to this release.
