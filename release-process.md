@@ -318,6 +318,12 @@ $ svn rm https://dist.apache.org/repos/dist/release/spark/spark-1.1.0
 You will also need to update `js/download.js` to indicate the release is not mirrored
 anymore, so that the correct links are generated on the site.
 
+If you also move the documentation of an old release to the ASF archive service
+(`https://archive.apache.org/dist/spark/docs/<version>/`), keep only a redirect `index.html`
+under `site/docs/<version>/` (see `site/docs/3.5.5/index.html`) and add the version to the
+`RedirectMatch` rules in `.htaccess`. Otherwise, links to pages other than the root of these docs
+(for example `/docs/<version>/sql-programming-guide.html`) will return 404.
+
 
 <p align="right"><a href="#top">Return to top</a></p>
 <h3 id="update-the-apache-spark-repository">Update the Spark Apache<span class="tm">&trade;</span> repository</h3>
