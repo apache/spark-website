@@ -17,7 +17,7 @@ This preview is not a stable release in terms of either API or functionality, bu
 access to try the code that will become Spark 4.2.0. If you would like to test the release,
 please <a href="https://dist.apache.org/repos/dist/release/spark/spark-4.2.0-preview4">download</a> it, and send feedback using either
 <a href="https://spark.apache.org/community.html">mailing lists</a> or
-<a href="https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK">JIRA</a>.
+<a href="https://issues.apache.org/jira/projects/SPARK/issues">JIRA</a>.
 The documentation is available at the <a href="https://spark.apache.org/docs/4.2.0-preview4/">link</a>.
 
 We'd like to thank our contributors and users for their contributions and early feedback to this release. This release would not have been possible without you.
