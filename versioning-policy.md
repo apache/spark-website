@@ -110,16 +110,16 @@ bug fixes and security patches.
 
 <h3>Spark 4.3, 4.4 and 4.5 release windows</h3>
 
-| Event | Spark 4.3 | Spark 4.4 | Spark 4.5 (tentative) |
+| Event | Spark 4.3 | Spark 4.4 | Spark 4.5 (tentative, 4.x LTS) |
 | ----- | ----- | ----- | ----- |
-| Code freeze. Release branch cut. | Aug 1st 2026 | November 16th 2026 | February 1st 2027 |
-| QA period. Focus on bug fixes, tests, stability and docs. Generally, no new features merged. | Mid Aug 2026 | November 16th – December 6th 2026 | February 1st – 21st 2027 |
-| Release candidates (RC), voting, etc. until final release passes | Late Aug 2026 | First RC by December 7th 2026 | First RC by February 22nd 2027 |
+| Code freeze. Release branch cut. | August 3rd 2026 | November 16th 2026 | February 1st 2027 |
+| QA period. Focus on bug fixes, tests, stability and docs. Generally, no new features merged. | August 3rd – 30th 2026 | November 16th – December 6th 2026 | February 1st – 21st 2027 |
+| Release candidates (RC), voting, etc. until final release passes | RC1 August 31st 2026; RC3 vote passed October 29th 2026; released October 30th 2026 | First RC by December 7th 2026 | First RC by February 22nd 2027 |
 
 <div class="release-pipeline" style="max-width: 820px; margin: 1em 0;">
 <svg viewBox="0 0 820 225" width="100%" role="img" aria-labelledby="release-pipeline-title release-pipeline-desc" style="font-size: 12px;">
 <title id="release-pipeline-title">Spark 4.3, 4.4 and 4.5 release pipeline</title>
-<desc id="release-pipeline-desc">Timeline from May 2026 to March 2027. Spark 4.3: development until the Aug 1st 2026 branch cut, QA in mid August, RC in late August 2026. Spark 4.4: development from August until the November 16th 2026 branch cut, QA from November 16th to December 6th 2026, first RC by December 7th 2026. Spark 4.5 (tentative): development from November 2026 until the February 1st 2027 branch cut, QA from February 1st to 21st 2027, first RC by February 22nd 2027. Each release is developed on branch-4.x while the previous one is in QA. RC and voting continue after the first RC until a release vote passes; final release dates are not shown.</desc>
+<desc id="release-pipeline-desc">Timeline from May 2026 to March 2027. Spark 4.3: development until the August 3rd 2026 branch cut, QA from August 3rd to 30th 2026, RC1 on August 31st 2026, RC and voting until the RC3 vote passed on October 29th 2026, released on October 30th 2026. Spark 4.4: development from August until the November 16th 2026 branch cut, QA from November 16th to December 6th 2026, first RC by December 7th 2026. Spark 4.5 (tentative, 4.x LTS): development from November 2026 until the February 1st 2027 branch cut, QA from February 1st to 21st 2027, first RC by February 22nd 2027. Each release is developed on branch-4.x while the previous one is in QA. For Spark 4.4 and 4.5, RC and voting continue after the first RC until a release vote passes; their final release dates are not shown.</desc>
 <g fill="#52514e">
 <text x="150" y="14">2026</text>
 <text x="586.8" y="14">2027</text>
@@ -135,35 +135,38 @@ bug fixes and security patches.
 <g fill="#0b0b0b" text-anchor="end">
 <text x="140" y="63">Spark 4.3</text>
 <text x="140" y="113">Spark 4.4</text>
-<text x="140" y="163">Spark 4.5 (tentative)</text>
+<text x="140" y="156">Spark 4.5 (tentative)</text>
+<text x="140" y="170" fill="#52514e">4.x LTS</text>
 </g>
 <g>
-<rect x="151" y="48" width="160.5" height="22" rx="3" fill="#86b6ef"><title>Spark 4.3 development on branch-4.x: until Aug 1st 2026</title></rect>
-<rect x="313.5" y="48" width="33.3" height="22" rx="3" fill="#2a78d6"><title>Spark 4.3 QA period: Mid Aug 2026</title></rect>
+<rect x="151" y="48" width="164" height="22" rx="3" fill="#86b6ef"><title>Spark 4.3 development on branch-4.x: until August 3rd 2026</title></rect>
+<rect x="317" y="48" width="47.5" height="22" rx="3" fill="#2a78d6"><title>Spark 4.3 QA period: August 3rd – 30th 2026</title></rect>
 <rect x="313.5" y="98" width="187" height="22" rx="3" fill="#86b6ef"><title>Spark 4.4 development on branch-4.x: Aug 2026 until November 16th 2026</title></rect>
 <rect x="502.5" y="98" width="35.1" height="22" rx="3" fill="#2a78d6"><title>Spark 4.4 QA period: November 16th – December 6th 2026</title></rect>
 </g>
 <g stroke="#52514e" stroke-width="1" stroke-dasharray="3 2">
-<rect x="502.5" y="148" width="134.1" height="22" rx="3" fill="#86b6ef"><title>Spark 4.5 (tentative) development on branch-4.x: November 2026 until February 1st 2027</title></rect>
-<rect x="638.6" y="148" width="35" height="22" rx="3" fill="#2a78d6"><title>Spark 4.5 (tentative) QA period: February 1st – 21st 2027</title></rect>
+<rect x="502.5" y="148" width="134.1" height="22" rx="3" fill="#86b6ef"><title>Spark 4.5 (tentative, 4.x LTS) development on branch-4.x: November 2026 until February 1st 2027</title></rect>
+<rect x="638.6" y="148" width="35" height="22" rx="3" fill="#2a78d6"><title>Spark 4.5 (tentative, 4.x LTS) QA period: February 1st – 21st 2027</title></rect>
 </g>
+<line x1="374.5" y1="59" x2="464.5" y2="59" stroke="#104281" stroke-width="2"><title>Spark 4.3 release candidates and voting: RC1 August 31st 2026 until the RC3 vote passed on October 29th 2026</title></line>
 <g fill="#104281" stroke="#ffffff" stroke-width="2">
-<path d="M347.8,50 L356.8,59 L347.8,68 L338.8,59 Z"><title>Spark 4.3 release candidates: Late Aug 2026</title></path>
+<path d="M365.5,50 L374.5,59 L365.5,68 L356.5,59 Z"><title>Spark 4.3 first release candidate: August 31st 2026</title></path>
+<circle cx="471.5" cy="59" r="7"><title>Spark 4.3.0 released: October 30th 2026</title></circle>
 <path d="M538.6,100 L547.6,109 L538.6,118 L529.6,109 Z"><title>Spark 4.4 first release candidate: by December 7th 2026</title></path>
-<path d="M674.6,150 L683.6,159 L674.6,168 L665.6,159 Z"><title>Spark 4.5 (tentative) first release candidate: by February 22nd 2027</title></path>
+<path d="M674.6,150 L683.6,159 L674.6,168 L665.6,159 Z"><title>Spark 4.5 (tentative, 4.x LTS) first release candidate: by February 22nd 2027</title></path>
 </g>
 <g stroke="#0b0b0b" stroke-width="1.5">
-<line x1="312.5" y1="42" x2="312.5" y2="70"/>
+<line x1="316" y1="42" x2="316" y2="70"/>
 <line x1="501.5" y1="92" x2="501.5" y2="120"/>
 <line x1="637.6" y1="142" x2="637.6" y2="170"/>
 </g>
 <g fill="#0b0b0b">
-<text x="316.5" y="43">Branch cut Aug 1</text>
+<text x="320" y="43">Branch cut Aug 3</text>
 <text x="505.5" y="93">Branch cut Nov 16</text>
 <text x="641.6" y="143">Branch cut Feb 1</text>
 </g>
 <g fill="#52514e">
-<text x="361.8" y="63">RC late Aug</text>
+<text x="483.5" y="63">RC1 Aug 31, released Oct 30</text>
 <text x="552.6" y="113">First RC by Dec 7</text>
 <text x="688.6" y="163">First RC by Feb 22</text>
 </g>
@@ -171,31 +174,33 @@ bug fixes and security patches.
 <rect x="150" y="194" width="12" height="12" rx="2" fill="#86b6ef"/><text x="168" y="204">Development on branch-4.x</text>
 <rect x="345" y="194" width="12" height="12" rx="2" fill="#2a78d6"/><text x="363" y="204">QA period</text>
 <path d="M446,193 L453,200 L446,207 L439,200 Z" fill="#104281"/><text x="458" y="204">First RC</text>
-<rect x="530" y="194" width="12" height="12" rx="2" fill="#ffffff" stroke="#52514e" stroke-dasharray="3 2"/><text x="548" y="204">Tentative dates</text>
+<circle cx="530" cy="200" r="6" fill="#104281"/><text x="541" y="204">Released</text>
+<rect x="612" y="194" width="12" height="12" rx="2" fill="#ffffff" stroke="#52514e" stroke-dasharray="3 2"/><text x="630" y="204">Tentative dates</text>
 </g>
 </g>
 </svg>
 </div>
 
-Each release is developed on `branch-4.x` while the previous release is in QA, so consecutive releases overlap. RC and voting continue after the first RC until a release vote passes, so the figure does not show final release dates. Bar positions are approximate; see the table above for the dates.
+Each release is developed on `branch-4.x` while the previous release is in QA, so consecutive releases overlap. For 4.3, the figure shows the actual dates, from the branch cut to the release. For 4.4 and 4.5, RC and voting continue after the first RC until a release vote passes, so the figure shows only the first RC. Bar positions are approximate; see the table above for the dates.
 
-The 4.4 dates follow the timeline proposed on the dev mailing list. The 4.5 dates are a projection based on the quarterly release cadence and a three-week QA period, and are subject to discussion on the dev mailing list.
+The 4.3 dates are the actual dates of the branch cut ([thread](https://lists.apache.org/thread/ml64vfvwj43gw1cbjfwmhlfdftp6x4xp)), the first RC ([vote](https://lists.apache.org/thread/6bhgq2w84zrv3sl4wr2zl8p23fvbsfrg)), the passing RC3 vote ([result](https://lists.apache.org/thread/631wfyhswlz9361pm3y466g04f7lk6sm)) and the release. The 4.4 dates follow the timeline proposed on the dev mailing list ([thread](https://lists.apache.org/thread/sscb3n2hs2f3kol1qp4zn9kb4bzpwsp1)). The 4.5 dates are a projection based on the quarterly release cadence and a three-week QA period, and are subject to discussion on the dev mailing list.
 
-<h3>Illustrative transition: 2026 and 2027</h3>
+<h3>Transition to the new release cadence</h3>
 
-The calendar below is an **example** to show how the community expects to bootstrap the faster cadence;
-exact dates stay subject to the usual release-discussion and voting process.
+The new cadence was adopted by the
+[SPIP: Accelerating Apache Spark Release Cadence](https://lists.apache.org/thread/31rx0xmwbhloljsowc9ksl6kk5vbb3r4)
+in December 2025 ([vote result](https://lists.apache.org/thread/2wsgvlzmkbc79k6hv6psww58mmhlo66l)). It applies to
+releases starting with **4.3.0**; it does not change commitments made for release lines that started earlier
+([discussion](https://lists.apache.org/thread/t45w2soc18j1grrfrckcg7fcfdtdx09p)).
 
-- **2026**: Ship **Apache Spark 4.2.0** on the timeline above (the last *large* feature drop before the
-  transition). **4.2.x** is not affected by this policy (development began before the SPIP); existing
-  commitments, including the **18**-month maintenance window for **4.2.x**, are unchanged. After **4.2.0**
-  is generally available, plan **Apache Spark 4.3.0** as the first quarterly feature release on the new
-  train (for example, roughly **three months** after the **4.2.0** GA date for the start of the **4.3** merge/RC
-  cycle&mdash;this is not a fixed rule, only an illustration of quarterly feature releases).
-- **2027**: Ship **Apache Spark 5.0.0** as the next **annual** major. Follow with quarterly **5.1.0**,
-  **5.2.0**, and **5.3.0** feature releases; **5.3.0** is the **5.x** LTS as the last **5.x** feature release
-  (for example targeting calendar quarters **2027 Q1** through **Q4** if the **5.0.0** major lands early
-  in the year).
+- **2026**: Apache Spark **4.2.0** (July 14th 2026) was the last feature release under the previous policy.
+  Apache Spark **4.3.0** (October 30th 2026) was the first quarterly feature release from `branch-4.x`.
+  No preview releases are published after 4.2 ([vote](https://lists.apache.org/thread/9k9dpt7xbyyfl7pkd4z0crloq2jdyy31)).
+- **4.x line**: `branch-4.x` continues to produce quarterly feature releases through **4.5.0**, which is
+  the **4.x** LTS release.
+- **5.x line**: Apache Spark **5.0.0** is the next annual major release, cut from `master`. Its timeline
+  will be proposed on the dev mailing list. **5.1.0**, **5.2.0** and **5.3.0** then follow quarterly from
+  `branch-5.x`, and **5.3.0** is the **5.x** LTS release.
 
 <h2>Maintenance releases and EOL</h2>
 
@@ -231,3 +236,21 @@ Critical security patches will be backported to all actively maintained branches
 on a case-by-case basis.
 
 As an exception from the normal versioning policy, version 3.5.x has an "extended" LTS period to allow for migrations to be completed. This extended LTS period will end *November 2027*. During the 3.5.x extended LTS period, we will only include security fixes. This extended LTS only applies to the primary Apache Spark project/repo and does not apply to sub projects with separate repos/releases (namely: Spark Connect for Swift/Rust/Go and Spark Kubernetes operator). Additionally, as Java 8 support may be removed from other projects (including Hadoop), should a dependency have a security fix that is not backported to a Java 8 compatible version we may decide to mark that vulnerability as a won't fix or release the new version without Java 8 support.
+
+<h3>Maintenance windows of current release lines</h3>
+
+Release lines that started before the new cadence (**4.2.x** and earlier) keep the maintenance window of
+the previous policy: they are maintained with bug fix releases for **18 months** from the release date of
+their first **x.y.0** release. The extended **3.5.x** LTS period described above is an exception. Release
+lines starting with **4.3.x** follow the maintenance windows in the table above, also counted from the
+release date of their first **x.y.0** release.
+
+| Release line | Maintenance window | First release | Maintained until |
+| ----- | ----- | ----- | ----- |
+| 3.5.x | Extended LTS, security fixes only (see above) | September 13th 2023 | November 2027 |
+| 4.0.x | 18 months (previous policy) | May 23rd 2025 | November 23rd 2026; 4.0.6 is planned as the last release |
+| 4.1.x | 18 months (previous policy) | December 16th 2025 | June 2027 |
+| 4.2.x | 18 months (previous policy) | July 14th 2026 | January 2028 |
+| 4.3.x | 6 months (new cadence) | October 30th 2026 | April 2027 |
+| 4.4.x | 6 months (new cadence) | Not yet released | 6 months after the 4.4.0 release |
+| 4.5.x | 18 months (4.x LTS) | Not yet released | 18 months after the 4.5.0 release |
