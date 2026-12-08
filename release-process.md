@@ -378,7 +378,7 @@ Next, update the rest of the Spark website. See how the previous releases are do
 * update `documentation.md` to add link to the docs for the new release
 * add the new release to `js/downloads.js` (attention to the order of releases)
 * update `downloads.md` to use the latest release in the linking example
-* add the new release to `site/static/versions.json` (attention to the order of releases) [for `spark version drop down` of the `PySpark` docs]
+* add the new release to `site/static/versions.json` (attention to the order of releases; used by the Spark documentation and PySpark version dropdowns)
 * check `security.md` for anything to update
 
 Commit these source files normally. You do not need to run `jekyll build` or commit anything else under `site/`. After the change is merged to `asf-site`, GitHub Actions generates the HTML under `site/` and pushes it for you.
