@@ -13,6 +13,6 @@ meta:
 
 Spark 1.6.2 is a maintenance release containing stability fixes. This release is based on the branch-1.6 maintenance branch of Spark. We strongly recommend all 1.6.x users to upgrade to this stable release.
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-1.6.2).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%201.6.2).
 
 We would like to acknowledge all community members for contributing patches to this release.

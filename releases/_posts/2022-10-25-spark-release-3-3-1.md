@@ -97,6 +97,6 @@ While being a maintence release we did still upgrade some dependencies in this r
   - [[SPARK-39725]](https://issues.apache.org/jira/browse/SPARK-39725): Upgrade jetty to 9.4.48.v20220622
   - [[SPARK-40782]](https://issues.apache.org/jira/browse/SPARK-40782): Upgrade jackson-databind to 2.13.4.1
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.3.1).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.3.1).
 
 We would like to acknowledge all community members for contributing patches to this release.

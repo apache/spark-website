@@ -13,6 +13,6 @@ meta:
 
 Spark 2.3.4 is a maintenance release containing stability fixes. This release is based on the branch-2.3 maintenance branch of Spark. We strongly recommend all 2.3.x users to upgrade to this stable release.
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-2.3.4).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.3.4).
 
 We would like to acknowledge all community members for contributing patches to this release.

@@ -37,6 +37,6 @@ Spark 2.4.5 is a maintenance release containing stability fixes. This release is
   - [[SPARK-26154]](https://issues.apache.org/jira/browse/SPARK-26154): Stream-stream joins - left outer join gives inconsistent output
   - [[SPARK-28344]](https://issues.apache.org/jira/browse/SPARK-28344): Fail the query if detect ambiguous self join
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-2.4.5).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.4.5).
 
 We would like to acknowledge all community members for contributing patches to this release.

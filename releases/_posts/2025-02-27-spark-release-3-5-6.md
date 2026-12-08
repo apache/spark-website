@@ -35,7 +35,7 @@ Spark 3.5.6 is the sixth maintenance release containing security and correctness
 While being a maintenance release we did still upgrade some dependencies in this release they are:
 - [[SPARK-52025]](https://issues.apache.org/jira/browse/SPARK-52025): Upgrade ORC to 1.9.6
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.5.6).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.5.6).
 
 We would like to acknowledge all community members for contributing patches to this release.
 

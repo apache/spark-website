@@ -161,7 +161,7 @@ related discussions.
 Often, the problem has been discussed before, with a resolution that doesn't require a code 
 change, or recording what kinds of changes will not be accepted as a resolution.
 - Search JIRA for existing issues: 
-<a href="https://issues.apache.org/jira/browse/SPARK">https://issues.apache.org/jira/browse/SPARK</a> 
+<a href="https://issues.apache.org/jira/projects/SPARK/issues">https://issues.apache.org/jira/projects/SPARK/issues</a> 
 - Type `spark [search terms]` at the top right search box. If a logically similar issue already 
 exists, then contribute to the discussion on the existing JIRA and pull request first, instead of 
 creating a new one.

@@ -52,7 +52,7 @@ While being a maintenance release we did still upgrade some dependencies in this
 - [[SPARK-54649]](https://issues.apache.org/jira/browse/SPARK-54649): Upgrade Jersey to 2.47
 - [[SPARK-54900]](https://issues.apache.org/jira/browse/SPARK-54900): Upgrade `ORC` to 1.9.8
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.5.8).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.5.8).
 
 We would like to acknowledge all community members for contributing patches to this release.
 

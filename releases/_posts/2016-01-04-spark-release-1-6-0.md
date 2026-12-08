@@ -13,7 +13,7 @@ meta:
 
 Apache Spark 1.6.0 is the seventh release on the 1.x line. This release includes contributions from 248+ contributors! To download Spark 1.6.0 visit the [downloads](http://spark.apache.org/downloads.html) page.
 
-You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/secure/ReleaseNote.jspa?version=12333083&projectId=12315420). We have curated a list of high level changes here:
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%201.6.0). We have curated a list of high level changes here:
 
 * This will become a table of contents (this text will be scraped).
 {:toc}

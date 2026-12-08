@@ -15,7 +15,7 @@ Spark 2.4.1 is a maintenance release containing stability fixes. This release is
 
 In Apache Spark 2.4.1, Scala 2.12 support is GA, and it's no longer experimental. We will drop Scala 2.11 support in Spark 3.0, so please provide us feedback.
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-2.4.1).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.4.1).
 
 ### Core and Spark SQL
 
