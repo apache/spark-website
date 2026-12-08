@@ -93,7 +93,7 @@ While being a maintenance release we did still upgrade some dependencies in this
   - [[SPARK-43949]](https://issues.apache.org/jira/browse/SPARK-43949): Upgrade cloudpickle to 2.2.1
   - [[SPARK-44053]](https://issues.apache.org/jira/browse/SPARK-44053): Update ORC to 1.8.4
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.4.1).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.4.1).
 
 We would like to acknowledge all community members for contributing patches to this release.
 

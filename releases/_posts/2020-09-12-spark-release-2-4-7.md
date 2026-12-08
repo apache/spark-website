@@ -93,7 +93,7 @@ Spark 2.4.7 is a maintenance release containing stability, correctness, and secu
 ### Known issues
 
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/v2.4.7-release-notes).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.4.7).
 
 We would like to acknowledge all community members for contributing patches to this release.
 

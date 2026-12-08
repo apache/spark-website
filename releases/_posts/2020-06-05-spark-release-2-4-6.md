@@ -47,6 +47,6 @@ While being a maintence release we did still upgrade some dependencies in this r
   - [[SPARK-28344]](https://issues.apache.org/jira/browse/SPARK-28344): Fail the query if detect ambiguous self join
 
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-2.4.6).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%202.4.6).
 
 We would like to acknowledge all community members for contributing patches to this release.

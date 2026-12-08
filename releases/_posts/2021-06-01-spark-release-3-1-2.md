@@ -121,6 +121,6 @@ While being a maintence release we did still upgrade some dependencies in this r
   - [[SPARK-34988]](https://issues.apache.org/jira/browse/SPARK-34988): Upgrade Jetty to 9.4.39 to fix CVE-2021-28165
   - [[SPARK-35210]](https://issues.apache.org/jira/browse/SPARK-35210): Upgrade Jetty to 9.4.40 to fix ERR_CONNECTION_RESET issue
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.1.2).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.1.2).
 
 We would like to acknowledge all community members for contributing patches to this release.

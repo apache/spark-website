@@ -31,6 +31,6 @@ Spark 3.3.3 is a maintenance release containing stability fixes. This release is
   - [[SPARK-44040]](https://issues.apache.org/jira/browse/SPARK-44040): Fix compute stats when AggregateExec node above QueryStageExec
   - [[SPARK-44251]](https://issues.apache.org/jira/browse/SPARK-44251): Potential for incorrect results or NPE when full outer USING join has null key value
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.3.3).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.3.3).
 
 We would like to acknowledge all community members for contributing patches to this release.

@@ -383,16 +383,22 @@ Next, update the rest of the Spark website. See how the previous releases are do
 
 Commit these source files normally. You do not need to run `jekyll build` or commit anything else under `site/`. After the change is merged to `asf-site`, GitHub Actions generates the HTML under `site/` and pushes it for you.
 
-Then, create the release notes. Go to the
-<a href="https://issues.apache.org/jira/projects/SPARK?selectedItem=com.atlassian.jira.jira-projects-plugin:release-page">release page in JIRA</a>,
-pick the release version from the list, then click on "Release Notes". Copy this URL and then make a short URL on
-<a href="https://s.apache.org/">s.apache.org</a>, sign in to your Apache account, and pick the ID as something like
-`spark-2.1.2`. Create a new release post under `releases/_posts` to include this short URL. The date of the post should
-be the date you create it.
+Then, create the release notes. Create a new release post under `releases/_posts` that links to the list of
+JIRA issues fixed in the release, using a JIRA search URL of the following form (replace `X.Y.Z` with the release version):
+
+```
+https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%20X.Y.Z
+```
+
+Do not link to the JIRA "Release Notes" page (`ReleaseNote.jspa`), the JIRA version page, or an `s.apache.org`
+short URL pointing to either of them: those pages require a JIRA login, so most visitors cannot open them.
+The JIRA search page above can be viewed without logging in. The date of the post should be the date you create it.
 
 After merging the change into the `asf-site` branch, confirm the GitHub Actions run finished and the generated HTML is on the site. You may need to create a follow-up empty commit to force synchronization between ASF's git and the website, and also the GitHub mirror. For some reason synchronization seems to not be reliable for this repository.
 
-On a related note, make sure the version is marked as released on JIRA. Go find the release page as above, eg.,
+On a related note, make sure the version is marked as released on JIRA. Go to the
+<a href="https://issues.apache.org/jira/projects/SPARK?selectedItem=com.atlassian.jira.jira-projects-plugin:release-page">release page in JIRA</a>
+(this requires logging in to JIRA), pick the release version from the list, eg.,
 [`https://issues.apache.org/jira/projects/SPARK/versions/12340295`](https://issues.apache.org/jira/projects/SPARK/versions/12340295),
 and click the "Release" button on the right and enter the release date.
 

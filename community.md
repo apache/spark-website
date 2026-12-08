@@ -160,7 +160,7 @@ Spark Meetups are grass-roots events organized and hosted by individuals in the 
 <a name="issue-tracker"></a>
 <h3>Issue tracker</h3>
 
-<p>The project tracks bugs and new features on <a href="https://issues.apache.org/jira/browse/SPARK">JIRA</a>. If you'd like, you can also subscribe to <a href="https://mail-archives.apache.org/mod_mbox/spark-issues/">issues@spark.apache.org</a> to receive emails about new issues, and <a href="https://mail-archives.apache.org/mod_mbox/spark-commits/">commits@spark.apache.org</a> to get emails about commits.</p>
+<p>The project tracks bugs and new features on <a href="https://issues.apache.org/jira/projects/SPARK/issues">JIRA</a>. If you'd like, you can also subscribe to <a href="https://mail-archives.apache.org/mod_mbox/spark-issues/">issues@spark.apache.org</a> to receive emails about new issues, and <a href="https://mail-archives.apache.org/mod_mbox/spark-commits/">commits@spark.apache.org</a> to get emails about commits.</p>
 
 <h3>Powered by</h3>
 

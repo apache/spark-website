@@ -76,7 +76,7 @@ While being a maintenance release we did still upgrade some dependencies in this
   - [[SPARK-43394]](https://issues.apache.org/jira/browse/SPARK-43394): Upgrade maven to 3.8.8
   - [[SPARK-45590]](https://issues.apache.org/jira/browse/SPARK-45590): Upgrade okio to 1.17.6 from 1.15.0
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.4.4).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.4.4).
 
 We would like to acknowledge all community members for contributing patches to this release.
 

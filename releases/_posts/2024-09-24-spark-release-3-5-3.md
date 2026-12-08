@@ -48,6 +48,6 @@ Spark 3.5.3 is the third maintenance release containing security and correctness
 
 - [[SPARK-45590]](https://issues.apache.org/jira/browse/SPARK-45590) - okio-1.15.0 CVE-2023-3635
 
-You can consult JIRA for the [detailed changes](https://s.apache.org/spark-3.5.3).
+You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%203.5.3).
 
 We would like to acknowledge all community members for contributing patches to this release.

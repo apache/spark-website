@@ -23,7 +23,7 @@ Arrow-optimized Python UDFs and Arrow-based PySpark IPC are now enabled by defau
 
 Data Source V2 gains transaction management, schema evolution for `INSERT`, richer operation metrics, and enhanced partition-stats filtering, and SQL adds a path-based name-resolution model (`SET PATH`, qualified names, `CURRENT_PATH()`) and metric views for semantic modeling.
 
-To download Apache Spark 4.2.0, please visit the [downloads](https://spark.apache.org/downloads.html) page. For [detailed changes](https://issues.apache.org/jira/projects/SPARK/versions/12356380), you can consult JIRA.
+To download Apache Spark 4.2.0, please visit the [downloads](https://spark.apache.org/downloads.html) page. For [detailed changes](https://issues.apache.org/jira/issues/?jql=project%20%3D%20SPARK%20AND%20fixVersion%20%3D%204.2.0), you can consult JIRA.
 
 * This will become a table of contents (this text will be scraped).
 {:toc}
