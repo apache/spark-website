@@ -36,6 +36,10 @@ initially launched Spark
   - We're building a variety of open source projects on Spark
   - We have both graduate students and a team of professional software engineers working on the stack
 - <a href="http://4quant.com">4Quant</a>
+- <a href="http://www.actnowib.com">Act Now</a>
+  - Spark powers NOW APPS, a big data, real-time, predictive analytics platform. We use Spark SQL, 
+  MLlib and GraphX components for both batch ETL and analytics applied to telecommunication data, 
+  providing faster and more meaningful insights and actionable data to the operators.
 - <a href="http://www.agilelab.it">Agile Lab</a>
   - enhancing big data. 360 customer view, log analysis, BI
 - <a href="http://www.taobao.com/">Alibaba Taobao</a>
@@ -100,16 +104,12 @@ searchable, aggregated source of live news feeds, public domain media and archiv
 - <a href="https://www.groupon.com">Groupon</a>
 - <a href="https://www.godatadriven.com">GoDataDriven</a>
   - Amsterdam based consultancy company helping companies to be successful with Spark
-- <a href="http://www.guavus.net/">Guavus</a>
-  - Stream processing of network machine data
 - <a href="http://us.hitachi-solutions.com">Hitachi Solutions</a>
-- <a href="http://hivedata.com/">The Hive</a>
 - <a href="http://www.research.ibm.com/labs/almaden/index.shtml">IBM Almaden</a>
 - <a href="http://www.infoobjects.com">InfoObjects</a>
   - Award winning Big Data consulting company with focus on Spark and Hadoop
 - <a href="http://en.inspur.com">Inspur</a>
 - <a href="https://iomete.com">IOMETE</a> - IOMETE offers a modern Cloud-Prem Data Lakehouse platform, extending cloud-like experience to on-premise and private clouds. Utilizing Apache Spark as the query engine, we enable running Spark Jobs and ML applications on AWS, Azure, GCP, or On-Prem. Discover more at <a href="https://iomete.com">IOMETE</a>.
-- <a href="http://sehir.istanbul.edu.tr/en/">Istanbul Sehir University</a>
 - <a href="http://www.kenshoo.com/">Kenshoo</a>
   - Digital marketing solutions and predictive media optimization
 - <a href="http://www.kelkoo.co.uk">Kelkoo</a>
@@ -143,10 +143,6 @@ Bayes). With these templates, you can create a custom predictive engine for prod
 efficiently.
 - <a href="http://premise.com">Premise</a>
 - <a href="http://www.quantifind.com">Quantifind</a>
-- <a href="http://radius.com">Radius Intelligence</a>
-  - Using Scala, Spark and MLLib for Radius Marketing and Sales intelligence platform including 
-  data aggregation, data processing, data clustering, data analysis and predictive modeling of all 
-  US businesses.
 - <a href="http://www.rondhuit.com/">RONDHUIT</a>
   - Machine Learning with Apache Mahout and Spark 
   <a href="http://www.rondhuit.com/services/training/mahout-ML.html">http://www.rondhuit.com/services/training/mahout-ML.html</a>
