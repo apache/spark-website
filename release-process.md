@@ -482,16 +482,16 @@ To create an official release, PMC members must configure GitHub Actions Secrets
 - `ASF_USERNAME`: Your Apache Software Foundation (ASF) account ID.
 - `ASF_PASSWORD`: The password for your ASF account.
 - `ASF_NEXUS_TOKEN`: ASF Nexus API token associated with your ASF account.
-  Can be found in https://repository.apache.org/#profile;User%20Token
+  Can be found in <https://repository.apache.org/#profile;User%20Token>
   It is written in `<password>...</password>` and ignore `User Code`.
 - `GPG_PRIVATE_KEY`: Your GPG private key, exported with:
   `gpg --armor --export-secret-keys ABCD1234 > private.key`.
   Make sure this key is registered with a public key server. See also [Preparing your setup](#preparing-your-setup).
 - `GPG_PASSPHRASE`: The passphrase for your GPG private key.
-- `PYPI_API_TOKEN`: Required when finalizing the release. If you do not already have the permission, request it via private@spark.apache.org. Once granted, you can create a token at https://pypi.org/manage/account/ with access to the following projects:
-  - https://pypi.org/project/pyspark/
-  - https://pypi.org/project/pyspark-connect/
-  - https://pypi.org/project/pyspark-client/
+- `PYPI_API_TOKEN`: Required when finalizing the release. If you do not already have the permission, request it via <private@spark.apache.org>. Once granted, you can create a token at <https://pypi.org/manage/account/> with access to the following projects:
+  - <https://pypi.org/project/pyspark/>
+  - <https://pypi.org/project/pyspark-connect/>
+  - <https://pypi.org/project/pyspark-client/>
 
 After setting up the secrets, make sure your release branch is up-to-date and synced with the corresponding branch in the Apache Spark repository.
 
@@ -518,7 +518,7 @@ cleaned up, follow these steps:
   - `RC=v3.5.6-rc1 && svn rm https://dist.apache.org/repos/dist/dev/spark/"${RC}"-bin/ -m "Removing RC artifacts"`
   - `RC=v3.5.6-rc1 && svn rm https://dist.apache.org/repos/dist/dev/spark/"${RC}"-docs/ -m "Removing RC artifacts"`
 - Drop the staging repository (if it exists) at:
-  https://repository.apache.org/#stagingRepositories
+  <https://repository.apache.org/#stagingRepositories>
 
 <h2 id="publishing-release">Publishing the release</h2>
 
