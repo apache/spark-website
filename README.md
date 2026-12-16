@@ -18,25 +18,6 @@ bundle install
 bundle exec jekyll serve
 ```
 
-### Building the site with Docker
-
-The most reliable way to ensure a compatible environment is to use the official Docker build image from the Apache Spark repository.
-
-If you haven't already, clone the [Apache Spark](https://github.com/apache/spark) repository. Navigate to
-the Spark root directory and run the following command to create the builder image:
-```
-docker build \
-  --tag docs-builder:latest \
-  --file dev/spark-test-image/docs/Dockerfile \
-  dev/spark-test-image-util/docs/
-```
-
-Once the image is built, navigate to the `spark-website` root directory, run the script which processes
-the Markdown files in the Docker container.
-```
-.dev/build-docs.sh
-```
-
 ## Deploying to production
 
 The website is deployed automatically by [ASF Infra][infra]. The deployment configuration is tracked by [.asf.yaml](./.asf.yaml) and is [documented here][asf-docs].
