@@ -36,7 +36,7 @@ Some quick tips when using StackOverflow:
 <h4>Mailing lists</h4>
 
 For broad, opinion based, ask for external resources, debug issues, bugs, contributing to the 
-project, and scenarios, it is recommended you use the user@spark.apache.org mailing list.
+project, and scenarios, it is recommended you use the <user@spark.apache.org> mailing list.
 
 <ul>
   <li>

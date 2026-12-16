@@ -17,4 +17,4 @@ The <a href="https://spark-packages.org">spark-packages</a> team has spun up a n
 
 If you are using `--packages` to specify artifacts on spark-packages, with spark-submit, spark-shell, etc., you will have to manually download and install the artifacts, before Spark 2.4.8, 3.0.3 and 3.1.2 are released.
 
-If you have any questions for using the new repository service, or any general questions for spark-packages, please reach out to feedback@spark-packages.org.
+If you have any questions for using the new repository service, or any general questions for spark-packages, please reach out to <feedback@spark-packages.org>.
