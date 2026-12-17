@@ -404,7 +404,7 @@ on your forked repository and start testing and validating your changes.
 the `master` branch of `apache/spark`. (Only in special cases would the PR be opened against other branches). This 
 will trigger workflows "On pull request*" (on Spark repo) that will look/watch for successful workflow runs on "your" forked repository (it will wait if one is running). 
      1. The PR title should be of the form `[SPARK-xxxx][COMPONENT] Title`, where `SPARK-xxxx` is 
-     the relevant JIRA number, `COMPONENT `is one of the PR categories shown at 
+     the relevant JIRA number, `COMPONENT` is one of the PR categories shown at 
      <a href="https://spark-prs.appspot.com/">spark-prs.appspot.com</a> and 
      Title may be the JIRA's title or a more specific title describing the PR itself.
      1. If the pull request is still a work in progress, and so is not ready to be merged, 

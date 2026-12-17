@@ -365,7 +365,7 @@ Support the GCM mode by <span style="text-decoration:underline;">aes_encrypt</sp
     * Support basic operations of timedelta Series/Index ([SPARK-37510](https://issues.apache.org/jira/browse/SPARK-37510))
     * Support ps.MultiIndex.dtypes ([SPARK-36930](https://issues.apache.org/jira/browse/SPARK-36930))
     * Implement Index.map ([SPARK-36469](https://issues.apache.org/jira/browse/SPARK-36469))
-    * Implement Series.__xor__ and Series.__rxor__ ([SPARK-36653](https://issues.apache.org/jira/browse/SPARK-36653))
+    * Implement `Series.__xor__` and `Series.__rxor__` ([SPARK-36653](https://issues.apache.org/jira/browse/SPARK-36653))
     * Implement unary operator `invert` of integral ps.Series/Index ([SPARK-36003](https://issues.apache.org/jira/browse/SPARK-36003))
     * Implement DataFrame.cov ([SPARK-36396](https://issues.apache.org/jira/browse/SPARK-36396))
     * Support str and timestamp for (Series|DataFrame).describe() ([SPARK-37657](https://issues.apache.org/jira/browse/SPARK-37657))
