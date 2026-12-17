@@ -131,7 +131,7 @@ To download Apache Spark 4.0.0, please visit the [downloads](https://spark.apach
 - [[SPARK-50258]](https://issues.apache.org/jira/browse/SPARK-50258) Fix output column order changed issue after AQE
 - [[SPARK-46693]](https://issues.apache.org/jira/browse/SPARK-46693) Inject `LocalLimitExec` when matching `OffsetAndLimit` or `LimitAndOffset`
 - [[SPARK-48873]](https://issues.apache.org/jira/browse/SPARK-48873) Use `UnsafeRow` in JSON parser
-- [[SPARK-45452]](https://issues.apache.org/jira/browse/SPARK-45452) Improve `InMemoryFileIndex` to use` FileSystem.listFiles` API
+- [[SPARK-45452]](https://issues.apache.org/jira/browse/SPARK-45452) Improve `InMemoryFileIndex` to use `FileSystem.listFiles` API
 - [[SPARK-48649]](https://issues.apache.org/jira/browse/SPARK-48649) Add `ignoreInvalidPartitionPaths` configs for skipping invalid partition paths
 - [[SPARK-45882]](https://issues.apache.org/jira/browse/SPARK-45882) `BroadcastHashJoinExec` propagate partitioning should respect CoalescedHashPartitioning
 
@@ -267,11 +267,11 @@ To download Apache Spark 4.0.0, please visit the [downloads](https://spark.apach
 - [[SPARK-45550]](https://issues.apache.org/jira/browse/SPARK-45550) Remove deprecated APIs from Pandas API on Spark
 - [[SPARK-45634]](https://issues.apache.org/jira/browse/SPARK-45634) Remove `DataFrame.get_dtype_counts` from Pandas API on Spark
 - [[SPARK-45165]](https://issues.apache.org/jira/browse/SPARK-45165) Remove `inplace` parameter from CategoricalIndex APIs
-- [[SPARK-45177]](https://issues.apache.org/jira/browse/SPARK-45177) Remove `col_space `parameter from `to_latex`
+- [[SPARK-45177]](https://issues.apache.org/jira/browse/SPARK-45177) Remove `col_space` parameter from `to_latex`
 - [[SPARK-45164]](https://issues.apache.org/jira/browse/SPARK-45164) Remove deprecated Index APIs
 - [[SPARK-45180]](https://issues.apache.org/jira/browse/SPARK-45180) Remove boolean inputs for inclusive parameter from `Series.between`
 - [[SPARK-43709]](https://issues.apache.org/jira/browse/SPARK-43709) Remove closed parameter from `ps.date_range` & enable test
-- [[SPARK-43453]](https://issues.apache.org/jira/browse/SPARK-43453) Ignore the names of` MultiIndex` when `axis=1` for `concat`
+- [[SPARK-43453]](https://issues.apache.org/jira/browse/SPARK-43453) Ignore the names of `MultiIndex` when `axis=1` for `concat`
 - [[SPARK-43433]](https://issues.apache.org/jira/browse/SPARK-43433) Match `GroupBy.nth` behavior to the latest Pandas
 - [[SPARK-43295]](https://issues.apache.org/jira/browse/SPARK-43295) Support string type columns for `DataFrameGroupBy.sum`
 

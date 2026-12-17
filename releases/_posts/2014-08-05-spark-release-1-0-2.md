@@ -38,7 +38,7 @@ Spark 1.0.2 contains bug fixes in several components. Some of the more important
 - Make hash of None consistent cross machines ([SPARK-2494](https://issues.apache.org/jira/browse/SPARK-2494))
 
 #### MLlib
- - mutable.BitSet in ALS not serializable with KryoSerializer ([SPARK-1977](https://issues.apache.org/jira/browse/SPARK-1977))
+- mutable.BitSet in ALS not serializable with KryoSerializer ([SPARK-1977](https://issues.apache.org/jira/browse/SPARK-1977))
 - fix bin offset in DecisionTree node aggregations ([SPARK-2152](https://issues.apache.org/jira/browse/SPARK-2152))
 
 #### Streaming
