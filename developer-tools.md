@@ -47,17 +47,17 @@ an assembly jar including all of Spark's dependencies and then re-package only S
 when making changes.
 
 ```
-$ build/sbt clean package
-$ ./bin/spark-shell
-$ export SPARK_PREPEND_CLASSES=true
-$ ./bin/spark-shell # Now it's using compiled classes
+build/sbt clean package
+./bin/spark-shell
+export SPARK_PREPEND_CLASSES=true
+./bin/spark-shell # Now it's using compiled classes
 # ... do some local development ... #
-$ build/sbt compile
-$ unset SPARK_PREPEND_CLASSES
-$ ./bin/spark-shell
- 
+build/sbt compile
+unset SPARK_PREPEND_CLASSES
+./bin/spark-shell
+
 # You can also use ~ to let sbt do incremental builds on file changes without running a new sbt session every time
-$ build/sbt ~compile
+build/sbt ~compile
 ```
 
 <h3>Building submodules individually</h3>
@@ -119,7 +119,7 @@ If you'd like to run just a single test in the `DAGSchedulerSuite`, e.g., a test
 If you'd prefer, you can run all of these commands on the command line (but this will be slower than running tests using an open console).  To do this, you need to surround `testOnly` and the following arguments in quotes:
 
 ```
-$ build/sbt "core/testOnly *DAGSchedulerSuite -- -z SPARK-12345"
+build/sbt "core/testOnly *DAGSchedulerSuite -- -z SPARK-12345"
 ```
 
 For more about how to run individual tests with sbt, see the [sbt documentation](https://www.scala-sbt.org/1.x/docs/Testing.html).
@@ -153,25 +153,25 @@ See [PySpark issue](https://issues.apache.org/jira/browse/SPARK-25473) and [Pyth
 To run test cases in a specific module:
 
 ```
-$ python/run-tests --testnames pyspark.sql.tests.test_arrow
+python/run-tests --testnames pyspark.sql.tests.test_arrow
 ```
 
 To run test cases in a specific class:
 
 ```
-$ python/run-tests --testnames 'pyspark.sql.tests.test_arrow ArrowTests'
+python/run-tests --testnames 'pyspark.sql.tests.test_arrow ArrowTests'
 ```
 
 To run single test case in a specific class:
 
 ```
-$ python/run-tests --testnames 'pyspark.sql.tests.test_arrow ArrowTests.test_null_conversion'
+python/run-tests --testnames 'pyspark.sql.tests.test_arrow ArrowTests.test_null_conversion'
 ```
 
 You can also run doctests in a specific module:
 
 ```
-$ python/run-tests --testnames pyspark.sql.dataframe
+python/run-tests --testnames pyspark.sql.dataframe
 ```
 
 Lastly, there is another script called `run-tests-with-coverage` in the same location, which generates coverage report for PySpark tests. It accepts same arguments with `run-tests`.
@@ -232,6 +232,7 @@ If the following error occurs when running ScalaTest
 An internal error occurred during: "Launching XYZSuite.scala".
 java.lang.NullPointerException
 ```
+
 It is due to an incorrect Scala library in the classpath. To fix it:
 
 - Right click on project
@@ -259,7 +260,7 @@ not introduce binary incompatibilities before opening a pull request.
 You can do so by running the following command:
 
 ```
-$ dev/mima
+dev/mima
 ```
 
 A binary incompatibility reported by MiMa might look like the following:
@@ -297,8 +298,8 @@ This is useful when reviewing code or testing patches locally. If you haven't ye
 Spark Git repository, use the following command:
 
 ```
-$ git clone https://github.com/apache/spark.git
-$ cd spark
+git clone https://github.com/apache/spark.git
+cd spark
 ```
 
 To enable this feature you'll need to configure the git remote repository to fetch pull request 
@@ -316,22 +317,22 @@ Once you've done this you can fetch remote pull requests
 
 ```
 # Fetch remote pull requests
-$ git fetch origin
+git fetch origin
 # Checkout a remote pull request
-$ git checkout origin/pr/112
+git checkout origin/pr/112
 # Create a local branch from a remote pull request
-$ git checkout origin/pr/112 -b new-branch
+git checkout origin/pr/112 -b new-branch
 ```
 
 <h3>Generating dependency graphs</h3>
 
 ```
-$ # sbt
-$ build/sbt dependencyTree
- 
-$ # Maven
-$ build/mvn -DskipTests install
-$ build/mvn dependency:tree
+# sbt
+build/sbt dependencyTree
+
+# Maven
+build/mvn -DskipTests install
+build/mvn dependency:tree
 ```
 
 <h3>Organizing imports</h3>
@@ -345,7 +346,7 @@ your code.  It can be configured to match the import ordering from the style gui
 To format Scala code, run the following command prior to submitting a PR:
 
 ```
-$ ./dev/scalafmt
+./dev/scalafmt
 ```
 
 By default, this script will format files that differ from git master. For more information, see <a href="https://scalameta.org/scalafmt/">scalafmt documentation</a>, but use the existing script not a locally installed version of scalafmt.
@@ -416,6 +417,7 @@ compiler options" field.  It will work then although the option will come back w
 reimports.  If you try to build any of the projects using quasiquotes (eg., sql) then you will 
 need to make that jar a compiler plugin (just below "Additional compiler options"). 
 Otherwise you will see errors like:
+
 ```
 /Users/irashid/github/spark/sql/catalyst/src/main/scala/org/apache/spark/sql/catalyst/expressions/codegen/CodeGenerator.scala
 Error:(147, 9) value q is not a member of StringContext
@@ -423,6 +425,7 @@ Error:(147, 9) value q is not a member of StringContext
         q"""
         ^ 
 ```
+
 <h4>Debug Spark remotely</h4>
 This part will show you how to debug Spark remotely with IntelliJ.
 
@@ -447,18 +450,25 @@ In general, there are 2 steps:
 The following is an example of how to trigger the remote debugging using SBT unit tests.
 
 Enter in SBT console
+
 ```
 ./build/sbt
 ```
+
 Switch to project where the target test locates, e.g.:
+
 ```
 sbt > project core
 ```
+
 Copy pasting the <i>Command line arguments for remote JVM</i>
+
 ```
 sbt > set javaOptions in Test += "-agentlib:jdwp=transport=dt_socket,server=n,suspend=n,address=localhost:5005"
 ```
+
 Set breakpoints with IntelliJ and run the test with SBT, e.g.:
+
 ```
 sbt > testOnly *SparkContextSuite -- -t "Only one SparkContext may be active at a time"
 ```
@@ -579,12 +589,14 @@ consider mirroring this file or including it on a custom AMI.
 - Copy the expanded YourKit files to each node using copy-dir: `~/spark-ec2/copy-dir /root/YourKit-JavaProfiler-2017.02`
 - Configure the Spark JVMs to use the YourKit profiling agent by editing `~/spark/conf/spark-env.sh` 
 and adding the lines
-```
-SPARK_DAEMON_JAVA_OPTS+=" -agentpath:/root/YourKit-JavaProfiler-2017.02/bin/linux-x86-64/libyjpagent.so=sampling"
-export SPARK_DAEMON_JAVA_OPTS
-SPARK_EXECUTOR_OPTS+=" -agentpath:/root/YourKit-JavaProfiler-2017.02/bin/linux-x86-64/libyjpagent.so=sampling"
-export SPARK_EXECUTOR_OPTS
-```
+
+  ```
+  SPARK_DAEMON_JAVA_OPTS+=" -agentpath:/root/YourKit-JavaProfiler-2017.02/bin/linux-x86-64/libyjpagent.so=sampling"
+  export SPARK_DAEMON_JAVA_OPTS
+  SPARK_EXECUTOR_OPTS+=" -agentpath:/root/YourKit-JavaProfiler-2017.02/bin/linux-x86-64/libyjpagent.so=sampling"
+  export SPARK_EXECUTOR_OPTS
+  ```
+
 - Copy the updated configuration to each node: `~/spark-ec2/copy-dir ~/spark/conf/spark-env.sh`
 - Restart your Spark cluster: `~/spark/bin/stop-all.sh` and `~/spark/bin/start-all.sh`
 - By default, the YourKit profiler agents use ports `10001-10010`. To connect the YourKit desktop

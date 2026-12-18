@@ -24,6 +24,7 @@ The most reliable way to ensure a compatible environment is to use the official 
 
 If you haven't already, clone the [Apache Spark](https://github.com/apache/spark) repository. Navigate to
 the Spark root directory and run the following command to create the builder image:
+
 ```
 docker build \
   --tag docs-builder:latest \
@@ -33,6 +34,7 @@ docker build \
 
 Once the image is built, navigate to the `spark-website` root directory, run the script which processes
 the Markdown files in the Docker container.
+
 ```
 .dev/build-docs.sh
 ```
