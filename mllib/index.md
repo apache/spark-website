@@ -29,7 +29,7 @@ subproject: MLlib
     <div style="margin-top: 15px; text-align: left; display: inline-block;">
       <div class="code">
         data = spark.read.format(<span class="string">"libsvm"</span>)\<br/>
-	    &nbsp;&nbsp;.load(<span class="string">"hdfs://..."</span>)<br/>
+        &nbsp;&nbsp;.load(<span class="string">"hdfs://..."</span>)<br/>
         <br/>
         model = <span class="sparkop">KMeans</span>(k=10).fit(data)
       </div>
