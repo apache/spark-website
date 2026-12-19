@@ -20,6 +20,7 @@ This page tracks external software projects that supplement Apache Spark and add
 - [dbt-spark](https://github.com/dbt-labs/dbt-spark) - Enables dbt to work with Apache Spark
 - [Hamilton](https://github.com/DAGWorks-Inc/hamilton) - Enables one to declaratively describe PySpark transformations that helps keep code testable, modular, and logically visualizable. 
 - [ScaleDP](https://stabrise.com/scaledp/) - An Open-Source Library for Processing Documents using AI/ML in Apache Spark.
+- [pyspark-nodecode](https://github.com/nodecode-ai/pyspark-nodecode) - PySpark UDFs, batched Pandas iterator UDFs, and DataFrame transforms for [Nodecode](https://nodecode.ai/) ([Cyber v1](https://nodecode.ai/cyber) and Decide v1 APIs) with structured security auditing and severity filtering. Available on [PyPI](https://pypi.org/project/pyspark-nodecode/).
 
 ## Connectors
 
