@@ -40,6 +40,7 @@ This page tracks external software projects that supplement Apache Spark and add
 - [lance-spark](https://github.com/lancedb/lance-spark) - Apache Spark connector for Lance datasets
 - [spark-clickhouse-connector](https://github.com/ClickHouse/spark-clickhouse-connector) - Apache Spark connector for ClickHouse
 - [adbc-driver-spark](https://adbc-drivers.org/drivers/spark/) - ADBC driver for Apache Spark
+- [spark-paymos-connector](https://github.com/Paymos-labs/spark-paymos-connector) - Apache Spark 4.0+ Python DataSource API and Structured Streaming connector for [Paymos](https://paymos.io/) crypto invoices, Payment Channels, and webhook reconciliation
 
 ## Open table formats
 
