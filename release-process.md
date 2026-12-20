@@ -126,7 +126,7 @@ Note that the last 8 digits (3FF6D044) of the public key is the <a href="https:/
 After generating the public key, we should upload it to <a href="https://infra.apache.org/release-signing.html#keyserver">public key server</a>:
 
 ```
-$ gpg --keyserver hkps://keys.openpgp.org --send-key 3FF6D044
+gpg --keyserver hkps://keys.openpgp.org --send-key 3FF6D044
 ```
 
 Please refer to <a href="https://infra.apache.org/release-signing.html#keyserver-upload">keyserver-upload</a> for details.
@@ -136,7 +136,7 @@ Please refer to <a href="https://infra.apache.org/release-signing.html#keyserver
 To get the code signing key (a.k.a ASCII-armored public key), run the command:
 
 ```
-$ gpg --export --armor 3FF6D044
+gpg --export --armor 3FF6D044
 ```
 
 And then append the generated key to the KEYS file by:
@@ -247,8 +247,8 @@ After the vote passes, to upload the binaries to Apache mirrors, you move the bi
 ```
 # Move the sub-directory in "dev" to the
 # corresponding directory in "release"
-$ export SVN_EDITOR=vim
-$ svn mv https://dist.apache.org/repos/dist/dev/spark/v1.1.1-rc2-bin https://dist.apache.org/repos/dist/release/spark/spark-1.1.1
+export SVN_EDITOR=vim
+svn mv https://dist.apache.org/repos/dist/dev/spark/v1.1.1-rc2-bin https://dist.apache.org/repos/dist/release/spark/spark-1.1.1
 
 # If you've added your signing key to the KEYS file, also update the release copy.
 svn co --depth=files "https://dist.apache.org/repos/dist/release/spark" svn-spark
@@ -312,7 +312,7 @@ Spark always keeps the latest maintenance released of each branch in the mirror 
 To delete older versions simply use svn rm:
 
 ```
-$ svn rm https://dist.apache.org/repos/dist/release/spark/spark-1.1.0
+svn rm https://dist.apache.org/repos/dist/release/spark/spark-1.1.0
 ```
 
 You will also need to update `js/download.js` to indicate the release is not mirrored
@@ -331,8 +331,8 @@ under `site/docs/<version>/` (see `site/docs/3.5.5/index.html`) and add the vers
 Check out the tagged commit for the release candidate that passed and apply the correct version tag.
 
 ```
-$ git tag v1.1.1 v1.1.1-rc2 # the RC that passed
-$ git push apache v1.1.1
+git tag v1.1.1 v1.1.1-rc2 # the RC that passed
+git push apache v1.1.1
 ```
 
 <p align="right"><a href="#top">Return to top</a></p>
@@ -353,22 +353,22 @@ spark-website directly, otherwise you need to re-build the docs.
 
 ```sh
 # Build the latest docs
-$ git checkout v1.1.1
-$ cd docs
-$ PRODUCTION=1 bundle exec jekyll build
+git checkout v1.1.1
+cd docs
+PRODUCTION=1 bundle exec jekyll build
 
 # Copy the new documentation to Apache
-$ git clone https://github.com/apache/spark-website
+git clone https://github.com/apache/spark-website
 ...
-$ cp -R _site spark-website/site/docs/1.1.1
+cp -R _site spark-website/site/docs/1.1.1
 
 # Update the "latest" link
-$ cd spark-website/site/docs
-$ rm latest
-$ ln -s 1.1.1 latest
-$ cd ../..
-$ git add site/docs/1.1.1 site/docs/latest
-$ git commit -m "Add docs for Spark 1.1.1"
+cd spark-website/site/docs
+rm latest
+ln -s 1.1.1 latest
+cd ../..
+git add site/docs/1.1.1 site/docs/latest
+git commit -m "Add docs for Spark 1.1.1"
 ```
 
 <h4 id="update-the-rest-of-the-spark-website">Update the rest of the Spark website</h4>
@@ -413,20 +413,20 @@ warnings about author names not being properly translated. To fix this, run
 which fetches potential replacements from GitHub and JIRA. For instance:
 
 ```
-$ cd dev/create-release
+cd dev/create-release
 # Set RELEASE_TAG and PREVIOUS_RELEASE_TAG
-$ export RELEASE_TAG=v1.1.1
-$ export PREVIOUS_RELEASE_TAG=v1.1.0
+export RELEASE_TAG=v1.1.1
+export PREVIOUS_RELEASE_TAG=v1.1.0
 # Generate initial contributors list, likely with warnings
-$ ./generate-contributors.py
+./generate-contributors.py
 # Set GITHUB_OAUTH_KEY.
-$ export GITHUB_OAUTH_KEY=blabla
+export GITHUB_OAUTH_KEY=blabla
 # Set either JIRA_ACCESS_TOKEN (for 4.0.0 and later) or JIRA_USERNAME / JIRA_PASSWORD.
-$ export JIRA_ACCESS_TOKEN=blabla
-$ export JIRA_USERNAME=blabla
-$ export JIRA_PASSWORD=blabla
+export JIRA_ACCESS_TOKEN=blabla
+export JIRA_USERNAME=blabla
+export JIRA_PASSWORD=blabla
 # Translate names generated in the previous step, reading from known_translations if necessary
-$ ./translate-contributors.py
+./translate-contributors.py
 ```
 
 Additionally, if you wish to give more specific credit for developers of larger patches, you may
@@ -436,18 +436,18 @@ were back ported into different branches.
 
 ```
 # Determine PR numbers closed only in the new release
-$ git log v1.1.1 | grep "Closes #" | cut -d " " -f 5,6 | grep Closes | sort > closed_1.1.1
-$ git log v1.1.0 | grep "Closes #" | cut -d " " -f 5,6 | grep Closes | sort > closed_1.1.0
-$ diff --new-line-format="" --unchanged-line-format="" closed_1.1.1 closed_1.1.0 > diff.txt
+git log v1.1.1 | grep "Closes #" | cut -d " " -f 5,6 | grep Closes | sort > closed_1.1.1
+git log v1.1.0 | grep "Closes #" | cut -d " " -f 5,6 | grep Closes | sort > closed_1.1.0
+diff --new-line-format="" --unchanged-line-format="" closed_1.1.1 closed_1.1.0 > diff.txt
 
 # Grep expression with all new patches
-$ EXPR=$(cat diff.txt | awk '{ print "\\("$1" "$2" \\)"; }' | tr "\n" "|" | sed -e "s/|/\\\|/g" | sed "s/\\\|$//")
+EXPR=$(cat diff.txt | awk '{ print "\\("$1" "$2" \\)"; }' | tr "\n" "|" | sed -e "s/|/\\\|/g" | sed "s/\\\|$//")
 
 # Contributor list
-$ git shortlog v1.1.1 --grep "$EXPR" > contrib.txt
+git shortlog v1.1.1 --grep "$EXPR" > contrib.txt
 
 # Large patch list (300+ lines)
-$ git log v1.1.1 --grep "$expr" --shortstat --oneline | grep -B 1 -e "[3-9][0-9][0-9] insert" -e "[1-9][1-9][1-9][1-9] insert" | grep SPARK > large-patches.txt
+git log v1.1.1 --grep "$expr" --shortstat --oneline | grep -B 1 -e "[3-9][0-9][0-9] insert" -e "[1-9][1-9][1-9][1-9] insert" | grep SPARK > large-patches.txt
 ```
 
 <p align="right"><a href="#top">Return to top</a></p>
@@ -482,16 +482,16 @@ To create an official release, PMC members must configure GitHub Actions Secrets
 - `ASF_USERNAME`: Your Apache Software Foundation (ASF) account ID.
 - `ASF_PASSWORD`: The password for your ASF account.
 - `ASF_NEXUS_TOKEN`: ASF Nexus API token associated with your ASF account.
-  Can be found in https://repository.apache.org/#profile;User%20Token
+  Can be found in <https://repository.apache.org/#profile;User%20Token>
   It is written in `<password>...</password>` and ignore `User Code`.
 - `GPG_PRIVATE_KEY`: Your GPG private key, exported with:
   `gpg --armor --export-secret-keys ABCD1234 > private.key`.
   Make sure this key is registered with a public key server. See also [Preparing your setup](#preparing-your-setup).
 - `GPG_PASSPHRASE`: The passphrase for your GPG private key.
-- `PYPI_API_TOKEN`: Required when finalizing the release. If you do not already have the permission, request it via private@spark.apache.org. Once granted, you can create a token at https://pypi.org/manage/account/ with access to the following projects:
-  - https://pypi.org/project/pyspark/
-  - https://pypi.org/project/pyspark-connect/
-  - https://pypi.org/project/pyspark-client/
+- `PYPI_API_TOKEN`: Required when finalizing the release. If you do not already have the permission, request it via <private@spark.apache.org>. Once granted, you can create a token at <https://pypi.org/manage/account/> with access to the following projects:
+  - <https://pypi.org/project/pyspark/>
+  - <https://pypi.org/project/pyspark-connect/>
+  - <https://pypi.org/project/pyspark-client/>
 
 After setting up the secrets, make sure your release branch is up-to-date and synced with the corresponding branch in the Apache Spark repository.
 
@@ -518,7 +518,7 @@ cleaned up, follow these steps:
   - `RC=v3.5.6-rc1 && svn rm https://dist.apache.org/repos/dist/dev/spark/"${RC}"-bin/ -m "Removing RC artifacts"`
   - `RC=v3.5.6-rc1 && svn rm https://dist.apache.org/repos/dist/dev/spark/"${RC}"-docs/ -m "Removing RC artifacts"`
 - Drop the staging repository (if it exists) at:
-  https://repository.apache.org/#stagingRepositories
+  <https://repository.apache.org/#stagingRepositories>
 
 <h2 id="publishing-release">Publishing the release</h2>
 

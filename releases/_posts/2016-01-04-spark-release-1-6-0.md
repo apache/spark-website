@@ -57,14 +57,14 @@ You can consult JIRA for the [detailed changes](https://issues.apache.org/jira/i
     - Made output operations visible in the streaming tab as progress bars. 
 
 ### MLlib
- - **New algorithms/models**
+- **New algorithms/models**
    - [SPARK-8518&nbsp;](https://issues.apache.org/jira/browse/SPARK-8518)  **Survival analysis** - Log-linear model for survival analysis
    - [SPARK-9834&nbsp;](https://issues.apache.org/jira/browse/SPARK-9834)  **Normal equation for least squares** - Normal equation solver, providing R-like model summary statistics
    - [SPARK-3147&nbsp;](https://issues.apache.org/jira/browse/SPARK-3147)  **Online hypothesis testing** - A/B testing in the Spark Streaming framework
    - [SPARK-9930&nbsp;](https://issues.apache.org/jira/browse/SPARK-9930)  **New feature transformers** - ChiSqSelector, QuantileDiscretizer, SQL transformer
    - [SPARK-6517&nbsp;](https://issues.apache.org/jira/browse/SPARK-6517)  **Bisecting K-Means clustering** - Fast top-down clustering variant of K-Means
 
- - **API improvements**
+- **API improvements**
    - **ML Pipelines**
      - [SPARK-6725&nbsp;](https://issues.apache.org/jira/browse/SPARK-6725)  **Pipeline persistence** - Save/load for ML Pipelines, with partial coverage of spark.ml algorithms
      - [SPARK-5565&nbsp;](https://issues.apache.org/jira/browse/SPARK-5565)  **LDA in ML Pipelines** - API for Latent Dirichlet Allocation in ML Pipelines

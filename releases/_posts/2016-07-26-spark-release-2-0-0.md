@@ -75,7 +75,7 @@ In addition, when building without Hive support, Spark SQL should have almost al
 ### MLlib
 The DataFrame-based API is now the primary API. The RDD-based API is entering maintenance mode. See the [MLlib guide](http://spark.apache.org/docs/2.0.0/ml-guide.html) for details
 
-####  New features
+#### New features
 
 - ML persistence: The DataFrames-based API provides near-complete support for saving and loading ML models and Pipelines in Scala, Java, Python, and R.  See this [blog post](https://databricks.com/blog/2016/05/31/apache-spark-2-0-preview-machine-learning-model-persistence.html) and the following JIRAs for details: SPARK-6725, SPARK-11939, SPARK-14311.
 - MLlib in R: SparkR now offers MLlib APIs for generalized linear models, naive Bayes, k-means clustering, and survival regression.  See [this talk](https://spark-summit.org/2016/events/recent-developments-in-sparkr-for-advanced-analytics/) to learn more.
@@ -148,7 +148,7 @@ The following changes might require updating existing applications that depend o
 - Java RDD’s flatMap and mapPartitions functions used to require functions returning Java Iterable. They have been updated to require functions returning Java iterator so the functions do not need to materialize all the data.
 - Java RDD’s countByKey and countAprroxDistinctByKey now returns a map from K to java.lang.Long, rather than to java.lang.Object.
 - When writing Parquet files, the summary files are not written by default. To re-enable it, users must set “parquet.enable.summary-metadata” to true.
-- The DataFrame-based API (spark.ml) now depends upon local linear algebra in spark.ml.linalg, rather than in spark.mllib.linalg.  This removes the last dependencies of spark.ml.* on spark.mllib.*. (SPARK-13944) See the MLlib migration guide for a full list of API changes.
+- The DataFrame-based API (spark.ml) now depends upon local linear algebra in spark.ml.linalg, rather than in spark.mllib.linalg.  This removes the last dependencies of `spark.ml.*` on `spark.mllib.*`. (SPARK-13944) See the MLlib migration guide for a full list of API changes.
 
 
 For a more complete list, please see [SPARK-11806](https://issues.apache.org/jira/browse/SPARK-11806) for deprecations and removals.

@@ -72,7 +72,7 @@ To download Apache Spark 4.1.0, please visit the [downloads](https://spark.apach
 #### Built-in Functions (77 new functions)
 - [[SPARK-52588]](https://issues.apache.org/jira/browse/SPARK-52588) Approx_top_k: accumulate and estimate
 - [[SPARK-52515]](https://issues.apache.org/jira/browse/SPARK-52515) Add approx_top_k function
-- [[SPARK-54199]](https://issues.apache.org/jira/browse/SPARK-54199)[[SPARK-53991]](https://issues.apache.org/jira/browse/SPARK-53991) new KLL quantiles sketch functions
+- [[SPARK-54199]](https://issues.apache.org/jira/browse/SPARK-54199) [[SPARK-53991]](https://issues.apache.org/jira/browse/SPARK-53991) new KLL quantiles sketch functions
 - [[SPARK-52407]](https://issues.apache.org/jira/browse/SPARK-52407) Add support for Theta Sketch
 - [[SPARK-53877]](https://issues.apache.org/jira/browse/SPARK-53877) Introduce BITMAP_AND_AGG function
 - [[SPARK-52798]](https://issues.apache.org/jira/browse/SPARK-52798) Add function approx_top_k_combine
@@ -156,14 +156,14 @@ To download Apache Spark 4.1.0, please visit the [downloads](https://spark.apach
 
 ### Streaming
 - [[SPARK-53736]](https://issues.apache.org/jira/browse/SPARK-53736) Real-time Mode in Structured Streaming (Scala stateless support)
-- [[SPARK-52171]](https://issues.apache.org/jira/browse/SPARK-52171)[[SPARK-51779]](https://issues.apache.org/jira/browse/SPARK-51779) Stream-stream join support with virtual column families including support with state data source reader
+- [[SPARK-52171]](https://issues.apache.org/jira/browse/SPARK-52171) [[SPARK-51779]](https://issues.apache.org/jira/browse/SPARK-51779) Stream-stream join support with virtual column families including support with state data source reader
 
 #### State Store
 - [[SPARK-51745]](https://issues.apache.org/jira/browse/SPARK-51745) Revamped lock management with RocksDB state store provider
 - [[SPARK-53001]](https://issues.apache.org/jira/browse/SPARK-53001) Integrate RocksDB Memory Usage with the Unified Memory Manager
 - [[SPARK-51358]](https://issues.apache.org/jira/browse/SPARK-51358) Snapshot lag detection with RocksDB state store provider
 - [[SPARK-51972]](https://issues.apache.org/jira/browse/SPARK-51972) File level checksum verification with RocksDB state store provider
-- [[SPARK-53332]](https://issues.apache.org/jira/browse/SPARK-53332)[[SPARK-53333]](https://issues.apache.org/jira/browse/SPARK-53333) State data source support with state checkpoint format v2
+- [[SPARK-53332]](https://issues.apache.org/jira/browse/SPARK-53332) [[SPARK-53333]](https://issues.apache.org/jira/browse/SPARK-53333) State data source support with state checkpoint format v2
 - [[SPARK-54121]](https://issues.apache.org/jira/browse/SPARK-54121) Automatic Snapshot Repair for State store
 - [[SPARK-51097]](https://issues.apache.org/jira/browse/SPARK-51097) Re-introduce RocksDB state store's last uploaded snapshot version instance metrics 
 - [[SPARK-51940]](https://issues.apache.org/jira/browse/SPARK-51940) Add interface for managing streaming checkpoint metadata

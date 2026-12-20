@@ -288,8 +288,10 @@ have the legal authority to do so.**
 
 If you are interested in working with the newest under-development code or contributing to Apache Spark development, you can check out the master branch from Git:
 
-    # Master development branch
-    git clone git://github.com/apache/spark.git
+```sh
+# Master development branch
+git clone git://github.com/apache/spark.git
+```
 
 Once you've downloaded Spark, you can find instructions for installing and building it on the <a href="{{site.baseurl}}/documentation.html">documentation page</a>.
 
@@ -370,28 +372,36 @@ and add them as needed.
       a specific issue. In practice, usually it is added when a JIRA type is a bug or a PR adds
       a couple of tests to an existing test class. See the examples below:
           - Scala
+
             ```
             test("SPARK-12345: a short description of the test") {
               ...
             ```
+
           - Java
+
             ```
             @Test
             public void testCase() {
               // SPARK-12345: a short description of the test
               ...
             ```
+
           - Python
+
             ```
             def test_case(self):
                 # SPARK-12345: a short description of the test
                 ...
             ```
+
           - R
+
             ```
             test_that("SPARK-12345: a short description of the test", {
               ...
             ```
+
 1. Consider whether benchmark results should be added or updated as part of the change, and add them as needed by
 <a href="{{site.baseurl}}/developer-tools.html#github-workflow-benchmarks">Running benchmarks in your forked repository</a>
 to generate benchmark results.
@@ -404,7 +414,7 @@ on your forked repository and start testing and validating your changes.
 the `master` branch of `apache/spark`. (Only in special cases would the PR be opened against other branches). This 
 will trigger workflows "On pull request*" (on Spark repo) that will look/watch for successful workflow runs on "your" forked repository (it will wait if one is running). 
      1. The PR title should be of the form `[SPARK-xxxx][COMPONENT] Title`, where `SPARK-xxxx` is 
-     the relevant JIRA number, `COMPONENT `is one of the PR categories shown at 
+     the relevant JIRA number, `COMPONENT` is one of the PR categories shown at 
      <a href="https://spark-prs.appspot.com/">spark-prs.appspot.com</a> and 
      Title may be the JIRA's title or a more specific title describing the PR itself.
      1. If the pull request is still a work in progress, and so is not ready to be merged, 

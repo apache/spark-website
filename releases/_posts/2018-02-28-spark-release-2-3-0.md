@@ -82,7 +82,7 @@ To download Apache Spark 2.3.0, visit the <a href="{{site.baseurl}}/downloads.ht
 
  - **New Features**
    - [[SPARK-21087](https://issues.apache.org/jira/browse/SPARK-21087)]: `CrossValidator` and `TrainValidationSplit` can collect all models when fitting (Scala/Java).  This allows you to inspect or save all fitted models.
-   - [[SPARK-19357](https://issues.apache.org/jira/browse/SPARK-19357)]: Meta-algorithms `CrossValidator`, `TrainValidationSplit, `OneVsRest` support a parallelism Param for fitting multiple sub-models in parallel Spark jobs
+   - [[SPARK-19357](https://issues.apache.org/jira/browse/SPARK-19357)]: Meta-algorithms `CrossValidator`, `TrainValidationSplit`, `OneVsRest` support a parallelism Param for fitting multiple sub-models in parallel Spark jobs
    - [[SPARK-17139](https://issues.apache.org/jira/browse/SPARK-17139)]: Model summary for multinomial logistic regression (Scala/Java/Python)
    - [[SPARK-18710](https://issues.apache.org/jira/browse/SPARK-18710)]: Add offset in GLM
    - [[SPARK-20199](https://issues.apache.org/jira/browse/SPARK-20199)]: Added `featureSubsetStrategy` Param to `GBTClassifier` and `GBTRegressor`.  Using this to subsample features can significantly improve training speed; this option has been a key strength of `xgboost`.

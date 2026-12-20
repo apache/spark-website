@@ -282,7 +282,7 @@ Please read the [migration guide](https://spark.apache.org/docs/3.0.0/ml-migrati
 A few other behavior changes that are missed in the migration guide:
 
   - In Spark 3.0, a multiclass logistic regression in Pyspark will now (correctly) return LogisticRegressionSummary, not the subclass BinaryLogisticRegressionSummary. The additional methods exposed by BinaryLogisticRegressionSummary would not work in this case anyway. ([SPARK-31681](https://issues.apache.org/jira/browse/SPARK-31681))
-  - In Spark 3.0, pyspark.ml.param.shared.Has* mixins do not provide any set*(self, value) setter methods anymore, use the respective self.set(self.*, value) instead. See SPARK-29093 for details. ([SPARK-29093](https://issues.apache.org/jira/browse/SPARK-29093))
+  - In Spark 3.0, `pyspark.ml.param.shared.Has*` mixins do not provide any `set*(self, value)` setter methods anymore, use the respective `self.set(self.*, value)` instead. See SPARK-29093 for details. ([SPARK-29093](https://issues.apache.org/jira/browse/SPARK-29093))
 
 *Programming guide: [Machine Learning Library (MLlib) Guide](https://spark.apache.org/docs/3.0.0/ml-guide.html).*
 

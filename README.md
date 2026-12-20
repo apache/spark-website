@@ -1,6 +1,6 @@
 # Apache Spark Main Website
 
-This repository captures the main Apache Spark website located at https://spark.apache.org. The programming docs under https://spark.apache.org/docs/ are [in the main Spark repo][main], not here. They are built separately for each release of Spark and then copied to the website under the `docs/` directory.
+This repository captures the main Apache Spark website located at <https://spark.apache.org>. The programming docs under <https://spark.apache.org/docs/> are [in the main Spark repo][main], not here. They are built separately for each release of Spark and then copied to the website under the `docs/` directory.
 
 [main]: https://github.com/apache/spark/tree/master/docs#readme
 
