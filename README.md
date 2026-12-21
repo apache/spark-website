@@ -14,6 +14,7 @@ Building the site requires Ruby 3.4 (pinned in [`.ruby-version`](./.ruby-version
 
 ```sh
 rbenv install --skip-existing
+eval "$(rbenv init -)"  # or add this to your shell profile
 bundle install
 bundle exec jekyll serve
 ```
