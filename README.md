@@ -10,13 +10,16 @@ To contribute changes, build and test the site locally, then submit a pull reque
 
 ## Building the site locally
 
-Building the site requires [Ruby 3](https://www.ruby-lang.org), [Jekyll](http://jekyllrb.com/docs), and [Rouge](https://github.com/rouge-ruby/rouge).
+Building the site requires Ruby 3.4 (pinned in [`.ruby-version`](./.ruby-version)). We recommend installing it with [rbenv](https://github.com/rbenv/rbenv#installation); Bundler comes with Ruby and will install Jekyll and the remaining dependencies into `.local_ruby_bundle`:
 
-```
-gem install bundler -v 2.4.22
+```sh
+eval "$(rbenv init -)"  # or add this to your shell profile
+rbenv install --skip-existing
 bundle install
 bundle exec jekyll serve
 ```
+
+Then open <http://localhost:4000> in your browser to preview your changes.
 
 ### Building the site with Docker
 
