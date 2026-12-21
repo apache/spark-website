@@ -13,8 +13,8 @@ To contribute changes, build and test the site locally, then submit a pull reque
 Building the site requires Ruby 3.4 (pinned in [`.ruby-version`](./.ruby-version)). We recommend installing it with [rbenv](https://github.com/rbenv/rbenv#installation); Bundler comes with Ruby and will install Jekyll and the remaining dependencies into `.local_ruby_bundle`:
 
 ```sh
-rbenv install --skip-existing
 eval "$(rbenv init -)"  # or add this to your shell profile
+rbenv install --skip-existing
 bundle install
 bundle exec jekyll serve
 ```
