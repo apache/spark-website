@@ -6,13 +6,12 @@ navigation:
   show: true
 ---
 
+<script src="{{site.baseurl}}/js/downloads.js"></script>
 <script type="text/javascript">
-window.onload = function () {
-  $(document).ready(function() {
-    initDownloads();
-    initReleaseNotes();
-  });
-}
+document.addEventListener("DOMContentLoaded", function () {
+  initDownloads();
+  initReleaseNotes();
+});
 </script>
 
 1. Choose a Spark release:
