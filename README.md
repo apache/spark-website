@@ -10,34 +10,16 @@ To contribute changes, build and test the site locally, then submit a pull reque
 
 ## Building the site locally
 
-Building the site requires [Ruby 3](https://www.ruby-lang.org), [Jekyll](http://jekyllrb.com/docs), and [Rouge](https://github.com/rouge-ruby/rouge).
+Building the site requires Ruby 3.4 (pinned in [`.ruby-version`](./.ruby-version)). We recommend installing it with [rbenv](https://github.com/rbenv/rbenv#installation); Bundler comes with Ruby and will install Jekyll and the remaining dependencies into `.local_ruby_bundle`:
 
-```
-gem install bundler -v 2.4.22
+```sh
+eval "$(rbenv init -)"  # or add this to your shell profile
+rbenv install --skip-existing
 bundle install
 bundle exec jekyll serve
 ```
 
-### Building the site with Docker
-
-The most reliable way to ensure a compatible environment is to use the official Docker build image from the Apache Spark repository.
-
-If you haven't already, clone the [Apache Spark](https://github.com/apache/spark) repository. Navigate to
-the Spark root directory and run the following command to create the builder image:
-
-```
-docker build \
-  --tag docs-builder:latest \
-  --file dev/spark-test-image/docs/Dockerfile \
-  dev/spark-test-image-util/docs/
-```
-
-Once the image is built, navigate to the `spark-website` root directory, run the script which processes
-the Markdown files in the Docker container.
-
-```
-.dev/build-docs.sh
-```
+Then open <http://localhost:4000> in your browser to preview your changes.
 
 ## Deploying to production
 

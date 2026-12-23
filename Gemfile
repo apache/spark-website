@@ -15,11 +15,11 @@
 # limitations under the License.
 #
 
-ruby ">= 3.0.0"
+ruby "~> 3.4"
 source "https://rubygems.org"
 
-gem "jekyll", "4.4.1"
-gem "rouge", "3.26.0"
+gem "jekyll", "~> 4.4"
+gem "rouge", "~> 3.26"
 
-gem "webrick", "~> 1.8.2"
-gem 'bigdecimal'
+# Required by liquid 4.0 on Ruby 3.4+, where bigdecimal is no longer a default gem.
+gem "bigdecimal"
