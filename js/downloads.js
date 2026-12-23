@@ -115,9 +115,7 @@ function updateDownloadLink() {
     downloadHref = "https://archive.apache.org/dist/spark/spark-" + version + "/" + artifactName;
   }
   var text = downloadHref.split("/").reverse()[0];
-  var onClick =
-    "trackOutboundLink(this, 'Release Download Links', 'apache_" + artifactName + "'); return false;";
-  var contents = "<a href=\"" + downloadHref + "\" onClick=\"" + onClick + "\">" + text + "</a>";
+  var contents = "<a href=\"" + downloadHref + "\">" + text + "</a>";
   append(downloadLink, contents);
 
   var sigHref = "https://downloads.apache.org/spark/spark-" + version + "/" + artifactName + ".asc";
