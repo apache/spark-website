@@ -29,7 +29,7 @@ Contributors should subscribe to this list and follow it in order to keep up to 
 happening in Spark. Answering questions is an excellent and visible way to help the community, 
 which also demonstrates your expertise.
 
-See the <a href="{{site.baseurl}}/mailing-lists.html">Mailing Lists guide</a> for guidelines 
+See the <a href="{{site.baseurl}}/community.html#mailing-lists">Mailing Lists guide</a> for guidelines 
 about how to effectively participate in discussions on the mailing list, as well as forums 
 like StackOverflow.
 
@@ -48,8 +48,6 @@ Anyone can view and comment on active changes here.
 Reviewing others' changes is a good way to learn how the change process works and gain exposure 
 to activity in various parts of the code. You can help by reviewing the changes and asking 
 questions or pointing out issues -- as simple as typos or small issues of style.
-See also <a href="https://spark-prs.appspot.com/">https://spark-prs.appspot.com/</a> for a
-convenient way to view and filter open PRs.
 
 <h2>Contributing documentation changes</h2>
 
@@ -73,9 +71,9 @@ libraries. Many new useful utilities or features belong outside of Spark rather 
 For example: language support probably has to be a part of core Spark, but, useful machine 
 learning algorithms can happily exist outside of MLlib.
 
-To that end, large and independent new functionality is often rejected for inclusion in Spark 
-itself, but, can and should be hosted as a separate project and repository, and included in 
-the <a href="https://spark-packages.org/">spark-packages.org</a> collection.
+To that end, large and independent new functionality is often rejected for inclusion in Spark
+itself, and should instead be hosted as a separate project and repository and listed on the
+<a href="{{site.baseurl}}/third-party-projects.html">Third-Party Projects</a> page.
 
 <h2>Contributing bug reports</h2>
 
@@ -97,14 +95,14 @@ Performance regression is also one kind of bug. The pull request to fix a perfor
 must provide a benchmark to prove the problem is indeed fixed.
 
 Note that, data correctness/data loss bugs are very serious. Make sure the corresponding bug 
-report JIRA ticket is labeled as `correctness` or `data-loss`. If the bug report doesn't get 
-enough attention, please send an email to `dev@spark.apache.org`, to draw more attentions.
+report JIRA ticket is labeled as `correctness` or `data-loss`. If the bug report doesn't get
+enough attention, please send an email to `dev@spark.apache.org` to draw more attention to it.
 
-It is possible to propose new features as well. These are generally not helpful unless 
-accompanied by detail, such as a design document and/or code change. Large new contributions 
-should consider <a href="https://spark-packages.org/">spark-packages.org</a> first (see above), 
-or be discussed on the mailing 
-list first. Feature requests may be rejected, or closed after a long period of inactivity.
+It is possible to propose new features as well. These are generally not helpful unless
+accompanied by detail, such as a design document and/or code change. Large new contributions
+should consider being hosted as a
+<a href="{{site.baseurl}}/third-party-projects.html">third-party project</a> first (see above),
+or be discussed on the mailing list first. Feature requests may be rejected, or closed after a long period of inactivity.
 
 <h2>Contributing to JIRA maintenance</h2>
 
@@ -175,14 +173,14 @@ and held to a higher standard of review than changes to less critical code.
 
 <h3>MLlib-specific contribution guidelines</h3>
 
-While a rich set of algorithms is an important goal for MLLib, scaling the project requires 
+While a rich set of algorithms is an important goal for MLlib, scaling the project requires
 that maintainability, consistency, and code quality come first. New algorithms should:
 
 - Be widely known
 - Be used and accepted (academic citations and concrete use cases can help justify this)
 - Be highly scalable
 - Be well documented
-- Have APIs consistent with other algorithms in MLLib that accomplish the same thing
+- Have APIs consistent with other algorithms in MLlib that accomplish the same thing
 - Come with a reasonable expectation of developer support.
 - Have `@Since` annotation on public classes, methods, and variables.
 
@@ -266,8 +264,8 @@ rather than receive iterations of review.
 - Band-aids a symptom of a bug only
 - Introduces complex new functionality, especially an API that needs to be supported
 - Adds complexity that only helps a niche use case
-- Adds user-space functionality that does not need to be maintained in Spark, but could be hosted 
-externally and indexed by <a href="https://spark-packages.org/">spark-packages.org</a> 
+- Adds user-space functionality that does not need to be maintained in Spark, and could instead be
+hosted externally and listed on <a href="{{site.baseurl}}/third-party-projects.html">Third-Party Projects</a>
 - Changes a public API or semantics (rarely allowed)
 - Adds large dependencies
 - Changes versions of existing dependencies
@@ -290,10 +288,10 @@ If you are interested in working with the newest under-development code or contr
 
 ```sh
 # Master development branch
-git clone git://github.com/apache/spark.git
+git clone https://github.com/apache/spark.git
 ```
 
-Once you've downloaded Spark, you can find instructions for installing and building it on the <a href="{{site.baseurl}}/documentation.html">documentation page</a>.
+Once you've downloaded Spark, you can find instructions for building it in the <a href="{{site.baseurl}}/docs/latest/building-spark.html">Building Spark</a> guide.
 
 <h3>JIRA</h3>
 
@@ -358,7 +356,7 @@ Example: `Fix typos in Foo scaladoc`
 Before creating a pull request in Apache Spark, it is important to check if tests can pass on your branch because 
 our GitHub Actions workflows automatically run tests for your pull request/following commits 
 and every run burdens the limited resources of GitHub Actions in Apache Spark repository.
-Below steps will take your through the process.
+The steps below will take you through the process.
 
 
 1. <a href="https://docs.github.com/en/pull-requests/how-tos/work-with-forks/fork-a-repo">Fork</a> the GitHub repository at 
@@ -413,10 +411,10 @@ on your forked repository and start testing and validating your changes.
 1. <a href="https://docs.github.com/en/pull-requests/reference/pull-requests">Open a pull request</a> against 
 the `master` branch of `apache/spark`. (Only in special cases would the PR be opened against other branches). This 
 will trigger workflows "On pull request*" (on Spark repo) that will look/watch for successful workflow runs on "your" forked repository (it will wait if one is running). 
-     1. The PR title should be of the form `[SPARK-xxxx][COMPONENT] Title`, where `SPARK-xxxx` is 
-     the relevant JIRA number, `COMPONENT` is one of the PR categories shown at 
-     <a href="https://spark-prs.appspot.com/">spark-prs.appspot.com</a> and 
-     Title may be the JIRA's title or a more specific title describing the PR itself.
+     1. The PR title should be of the form `[SPARK-xxxx][COMPONENT] Title`, where `SPARK-xxxx` is
+     the relevant JIRA number, `COMPONENT` is one of the tags defined in `COMPONENTS` in
+     <a href="https://github.com/apache/spark/blob/master/dev/merge_spark_pr.py">`dev/merge_spark_pr.py`</a>,
+     and Title may be the JIRA's title or a more specific title describing the PR itself.
      1. If the pull request is still a work in progress, and so is not ready to be merged, 
      but needs to be pushed to GitHub to facilitate review, then add `[WIP]` after the component.
      1. Consider identifying committers or other contributors who have worked on the code being 
@@ -486,12 +484,12 @@ Please follow the style of the existing codebase.
 <a href="https://peps.python.org/pep-0008/">PEP 8</a> with one exception: 
 lines can be up to 100 characters in length, not 79.
 - For R code, Apache Spark follows
-<a href="https://google.github.io/styleguide/Rguide.xml">Google's R Style Guide</a> with three exceptions:
-lines can be up to 100 characters in length, not 80, there is no limit on function name but it has a initial
-lower case letter and S4 objects/methods are allowed.
-- For Java code, Apache Spark follows
-<a href="https://www.oracle.com/java/technologies/javase/codeconventions-contents.html">Oracle's Java code conventions</a> and
-Scala guidelines below. The latter is preferred.
+<a href="https://google.github.io/styleguide/Rguide.html">Google's R Style Guide</a> with three exceptions:
+lines can be up to 100 characters in length, not 80, there is no limit on function name but it has an initial
+lower case letter, and S4 objects/methods are allowed.
+- For Java code, Apache Spark follows the
+<a href="https://github.com/apache/spark/blob/master/dev/checkstyle.xml">Checkstyle rules</a>
+(run via `./dev/lint-java`) and the Scala guidelines below.
 - For Scala code, Apache Spark follows the official 
 <a href="https://docs.scala-lang.org/style/">Scala style guide</a> and
 <a href="https://github.com/databricks/scala-style-guide">Databricks Scala guide</a>. The latter is preferred. To format Scala code, run ./dev/scalafmt prior to submitting a PR.
