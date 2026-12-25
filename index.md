@@ -197,9 +197,11 @@ df.where("age > 21")
             </div>
             <div class="tab-pane fade" id="nav-java" role="tabpanel" aria-labelledby="nav-java-tab">
                 <div class="mb-2 title">Run now</div>
+                <div style="font-size: 16px;">Spark does not ship a Java REPL. Package your application as a JAR (see the <a class="link-light text-decoration-underline" href="{{site.baseurl}}/docs/latest/quick-start.html#self-contained-applications">Quick Start</a>) and run it with <code>spark-submit</code>:</div>
                 <div class="code">
-                    <p>$ docker run -it --rm spark /opt/spark/bin/spark-shell</p>
-                    <p>scala></p>
+                    <p style="white-space: pre-wrap;">$ docker run --rm -v ./your-app.jar:/opt/spark/work-dir/your-app.jar \
+  spark /opt/spark/bin/spark-submit \
+  --class YourMainClass /opt/spark/work-dir/your-app.jar</p>
                 </div>
                 <div class="examples mt-5">
                     <div class="window"><span class="circle red"></span><span class="circle yellow"></span><span class="circle green"></span></div>
