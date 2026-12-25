@@ -64,6 +64,7 @@ database, with in-memory option capable of sub-second concurrent queries
 - <a href="https://developer.ibm.com/storage/products/ibm-spectrum-conductor-spark/">IBM Spectrum Conductor</a> - Cluster management software that integrates with Spark and modern computing frameworks.
 - <a href="https://mlflow.org">MLflow</a> - Open source platform to manage the machine learning lifecycle, including deploying models from diverse machine learning libraries on Apache Spark.
 - <a href="https://datafu.apache.org/docs/spark/getting-started.html">Apache DataFu</a> - A collection of utils and user-defined-functions for working with large scale data in Apache Spark, as well as making Scala-Python interoperability easier.
+- [Domain Names for Apache Spark](https://arabyhost.com/en/guides/apache-spark-domain-names/) - SQL functions for links, email addresses and domain names: the registrable domain, the public suffix and Punycode.
 
 <h2>Applications using Spark</h2>
 
