@@ -281,10 +281,10 @@ JIRA number of the issue you're working on as well as its title.
 
 For the problem described above, we might add the following:
 
-{% highlight scala %}
+```scala
 // [SPARK-zz][CORE] Fix an issue
 ProblemFilters.exclude[DirectMissingMethodProblem]("org.apache.spark.SomeClass.this")
-{% endhighlight %}
+```
 
 Otherwise, you will have to resolve those incompatibilies before opening or
 updating your pull request. Usually, the problems reported by MiMa are

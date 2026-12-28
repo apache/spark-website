@@ -119,14 +119,17 @@ navigation:
                         </div>
                     </nav>
                     <div class="tab-content spark-install" id="nav-exampleContent">
-                        <div class="tab-pane show active" id="nav-quick_start" role="tabpanel" aria-labelledby="nav-quick_start-tab">
-{% highlight python %}
+<div class="tab-pane show active" id="nav-quick_start" role="tabpanel" aria-labelledby="nav-quick_start-tab" markdown="1">
+
+```python
 df = spark.read.json("logs.json")
 df.where("age > 21").select("name.first").show()
-{% endhighlight %}
-                        </div>
-                        <div class="tab-pane" id="nav-machine_learning" role="tabpanel" aria-labelledby="nav-machine_learning-tab">
-{% highlight python %}
+```
+
+</div>
+<div class="tab-pane" id="nav-machine_learning" role="tabpanel" aria-labelledby="nav-machine_learning-tab" markdown="1">
+
+```python
 # Every record contains a label and feature vector
 df = spark.createDataFrame(data, ["label", "features"])
 
@@ -141,10 +144,12 @@ model = rf.fit(train_df)
 
 # Generate predictions on the test dataset.
 model.transform(test_df).show()
-{% endhighlight %}
-                        </div>
-                        <div class="tab-pane" id="nav-analytics" role="tabpanel" aria-labelledby="nav-ad-tab">
-{% highlight python %}
+```
+
+</div>
+<div class="tab-pane" id="nav-analytics" role="tabpanel" aria-labelledby="nav-ad-tab" markdown="1">
+
+```python
 df = spark.read.csv("accounts.csv", header=True)
 
 # Select subset of features and filter for balance > 0
@@ -152,8 +157,9 @@ filtered_df = df.select("AccountBalance", "CountOfDependents").filter("AccountBa
 
 # Generate summary statistics
 filtered_df.summary().show()
-{% endhighlight %}
-                        </div>
+```
+
+</div>
                     </div>
                 </div>
             </div>
@@ -165,16 +171,18 @@ filtered_df.summary().show()
                 </div>
                 <div class="examples mt-5">
                     <div class="window"><span class="circle red"></span><span class="circle yellow"></span><span class="circle green"></span></div>
-                    <div class="spark-code">
-{% highlight sql %}
+<div class="spark-code" markdown="1">
+
+```sql
 SELECT
   name.first AS first_name,
   name.last AS last_name,
   age
 FROM json.`logs.json`
   WHERE age > 21;
-{% endhighlight %}
-                    </div>
+```
+
+</div>
                 </div>
             </div>
             <div class="tab-pane fade" id="nav-scala" role="tabpanel" aria-labelledby="nav-scala-tab">
@@ -186,13 +194,15 @@ FROM json.`logs.json`
                 <div class="examples mt-5">
                     <div class="window"><span class="circle red"></span><span class="circle yellow"></span><span
                             class="circle green"></span></div>
-                    <div class="spark-code">
-{% highlight scala %}
+<div class="spark-code" markdown="1">
+
+```scala
 val df = spark.read.json("logs.json")
 df.where("age > 21")
   .select("name.first").show()
-{% endhighlight %}
-                    </div>
+```
+
+</div>
                 </div>
             </div>
             <div class="tab-pane fade" id="nav-java" role="tabpanel" aria-labelledby="nav-java-tab">
@@ -203,13 +213,15 @@ df.where("age > 21")
                 </div>
                 <div class="examples mt-5">
                     <div class="window"><span class="circle red"></span><span class="circle yellow"></span><span class="circle green"></span></div>
-                    <div class="spark-code">
-{% highlight java %}
+<div class="spark-code" markdown="1">
+
+```java
 Dataset df = spark.read().json("logs.json");
 df.where("age > 21")
   .select("name.first").show();
-{% endhighlight %}
-                    </div>
+```
+
+</div>
                 </div>
             </div>
             <div class="tab-pane fade" id="nav-r" role="tabpanel" aria-labelledby="nav-r-tab">
@@ -220,13 +232,15 @@ df.where("age > 21")
                 </div>
                 <div class="examples mt-5">
                     <div class="window"><span class="circle red"></span><span class="circle yellow"></span><span class="circle green"></span></div>
-                    <div class="spark-code">
-{% highlight r %}
+<div class="spark-code" markdown="1">
+
+```r
 df <- read.json(path = "logs.json")
 df <- filter(df, df$age > 21)
 head(select(df, df$name.first))
-{% endhighlight %}
-                    </div>
+```
+
+</div>
                 </div>
             </div>
         </div>
