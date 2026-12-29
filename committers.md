@@ -195,9 +195,9 @@ it. So please don't add any test commits or anything like that, only real patche
 
 <h4>Setting up remotes</h4>
 
-To use the `merge_spark_pr.py` script described below, you 
-will need to add a git remote called `apache` at `https://github.com/apache/spark`, 
-as well as one called `apache-github` at `git://github.com/apache/spark`.
+To use the `merge_spark_pr.py` script described below, you
+will need to add a git remote called `apache` at `https://github.com/apache/spark`,
+as well as one called `apache-github` at `https://github.com/apache/spark`.
 
 The `apache` (the default value of `PUSH_REMOTE_NAME` environment variable) is the remote used for pushing the squashed commits
 and `apache-github` (default value of `PR_REMOTE_NAME`) is the remote used for pulling the changes.
